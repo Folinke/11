@@ -1,0 +1,3058 @@
+<!DOCTYPE HTML>
+<html id="ne_wrap">
+ <head>
+  <meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+  <meta content="http://tech.163.com/special/5g_2019/" name="model_url">
+   <title>
+    5G_网易科技频道
+   </title>
+   <!-- 手机UA跳转 -->
+   <script data-type="touch/index" type="text/javascript">
+    !function e(t,n,r){function o(c,a){if(!n[c]){if(!t[c]){var u="function"==typeof require&&require;if(!a&&u)return u(c,!0);if(i)return i(c,!0);var s=new Error("Cannot find module '"+c+"'");throw s.code="MODULE_NOT_FOUND",s}var f=n[c]={exports:{}};t[c][0].call(f.exports,function(e){var n=t[c][1][e];return o(n||e)},f,f.exports,e,t,n,r)}return n[c].exports}for(var i="function"==typeof require&&require,c=0;c<r.length;c++)o(r[c]);return o}({1:[function(e,t,n){var r=["play.163.com"];t.exports=r},{}],2:[function(e,t,n){var r=e("./pc2wap"),o={news:{c3g:"news",child:{shehui:{c3g:"society"},domestic:{c3g:"domestic"},world:{c3g:"international"},history:{c3g:"history"},air:{c3g:"air",up:1},photo:{surl:"https://m.163.com/touch/photo/subchannel/news/#adaptation=pc",c3g:"photo"}}},ent:{c3g:"ent",child:{tv:{c3g:"television"},movie:{c3g:"movie"},star_news:{c3g:"star"},music:{c3g:"music"}}},sports:{c3g:"sports",child:{nba:{surl:"https://m.163.com/touch/sport_sub.html?cid=nba&adaptation=pc",c3g:"nba"},cba:{surl:"https://m.163.com/touch/sport_sub.html?cid=cba&adaptation=pc",c3g:"cba"}}},money:{c3g:"money",child:{stock:{c3g:"shares"},fund:{c3g:"fund"}}},biz:{under:"money",c3g:"commercial"},auto:{c3g:"auto"},war:{c3g:"war"},v:{c3g:"liveshow",child:{video:{c3g:"video"},zongyi:{c3g:"video",up:1}}},fashion:{c3g:"lady"},lady:{c3g:"lady"},dy:{c3g:"dy"},mobile:{c3g:"mobile",child:{Apple:{c3g:"ios"}}},tech:{c3g:"tech",child:{vr:{c3g:"vr"},techcolumn:{c3g:"nejudge"}}},digi:{c3g:"digi"},edu:{c3g:"edu",child:{liuxue:{c3g:"aboard"},yimin:{c3g:"migrant"},en:{c3g:"foreign"}}},jiankang:{c3g:"jiankang"},travel:{c3g:"travel"},baby:{c3g:"baby"},art:{c3g:"art"},blog:{c3g:"blog"},jiu:{c3g:"jiu"}};r(function(e,t,n,r){var i=/https?:\/\/(?:.*\.)?([a-z0-9]*)\.163\.com(\/\w+)?(\/$|\/\?.*|$|\?.*|#.*|\/#.*)/.exec(t);if(i){var c=i[1],a=i[2]?i[2].substring(1):void 0;if(o.hasOwnProperty(c)){var u=o[c],s=u.c3g,f=s;if(a&&u.hasOwnProperty("child")&&"object"==typeof u.child[a]){var l=u.child[a];if(l.surl)return l.surl;var h=l.c3g;f=s+"/subchannel/"+h,l.up&&(f=h)}return u.hasOwnProperty("under")&&(f=u.under+"/subchannel/"+s),"https://m.163.com/touch/"+f+"/#adaptation=pc"+n+e}}return!1})},{"./pc2wap":3}],3:[function(e,t,n){var r=e("./utils"),o=function(e){if(!/noredirect/i.test(location.search)){var t=window.location.href,n=new r.URL(t),o=n.hostname;if(!r.blockedDomain(o)&&r.isMobile()){var i=n.search.length>0?n.search.substring(1):"",c=n.hash;i.length>0&&"&"!==i[0]&&(i="&"+i);var a=function(){var e=document.referrer;return e?"&refer="+encodeURIComponent(e):""}(),u=e&&e(a,t,i,c);u&&(window.location.href=u)}}};t.exports=o},{"./utils":4}],4:[function(e,t,n){var r=e("./domainBlocked.config"),o={URL:function(){var e,t=self.URL;try{t&&("href"in(e=new self.URL("http://m.163.com"))||(e=void 0))}catch(e){console.log(e)}return function(n){if(e)return new t(n);var r=document.createElement("a");return r.href=n,r}}(),isMobile:function(e){return/android.*?mobile|ipod|blackberry|bb\d+|phone|WindowsWechat/i.test(e||navigator.userAgent)},isPAD:function(e){return/iPad/i.test(e||navigator.userAgent)},blockedDomain:function(e){return-1!=r.indexOf(e)}};t.exports=o},{"./domainBlocked.config":1}]},{},[2]);
+   </script>
+   <script type="text/javascript">
+    (function() {
+    if(/s=noRedirect/i.test(location.search)) return; 
+    if(/AppleWebKit.*Mobile/i.test(navigator.userAgent) || (/MIDP|SymbianOS|NOKIA|SAMSUNG|LG|NEC|TCL|Alcatel|BIRD|DBTEL|Dopod|PHILIPS|HAIER|LENOVO|MOT-|Nokia|SonyEricsson|SIE-|Amoi|ZTE/.test(navigator.userAgent))) {
+        try {
+            if(/Android|Windows Phone|webOS|iPhone|iPod|BlackBerry/i.test(navigator.userAgent)) {
+                window.location.href = "//m.163.com/touch/tech/";
+            } else if(/iPad/i.test(navigator.userAgent)) {
+            }
+        } catch(e) {}
+    }   
+})();
+   </script>
+   <link href="https://static.ws.126.net/f2e/tech/common2015/css/sitehead.EEskuzjUiYFt.13.css" rel="stylesheet" type="text/css"/>
+   <style>
+    .ntes-nav-main{width:auto;height:100%}
+.kaolaicon{background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png24.png);_background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png8.png);background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029.svg),none;background-position:0 0;background-repeat:no-repeat}
+.boboicon{background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png24.png);_background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png8.png);background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029.svg),none;background-position:0 -23px;background-repeat:no-repeat}
+.mailicon{background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png24.png);_background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png8.png);background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029.svg),none;background-position:0 -46px;background-repeat:no-repeat}
+.moneyicon{background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png24.png);_background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png8.png);background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029.svg),none;background-position:0 -69px;background-repeat:no-repeat}
+.carticon{background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png24.png);_background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png8.png);background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029.svg),none;background-position:0 -92px;background-repeat:no-repeat}
+.huatianicon{background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png24.png);_background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png8.png);background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029.svg),none;background-position:0 -115px;background-repeat:no-repeat}
+.mobileicon{background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png24.png);_background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png8.png);background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029.svg),none;background-position:0 -138px;background-repeat:no-repeat}
+.loftericon{background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png24.png);_background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png8.png);background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029.svg),none;background-position:0 -162px;background-repeat:no-repeat}
+.studyicon{background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png24.png);_background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png8.png);background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029.svg),none;background-position:0 -184px;background-repeat:no-repeat}
+@keyframes movemenu{0%{background-position:-1px 7px}
+100%{background-position:-301px 7px}
+}
+@keyframes menu{0%{width:24px}
+45%{width:6px}
+90%{width:24px}
+100%{width:24px}
+}
+.ntes-nav{border-bottom:0;height:45px}
+.ntes-nav .ntes_cnav_logo{margin-left:40px}
+.ntes-nav-select-arr{position:absolute;z-index:10;right:7px;top:20px;font-size:0;height:5px;width:10px;line-height:0;border:0 none;background:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/nav_sprite_v42.png) 0 -704px no-repeat;_background:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/nav_sprite_ie6_v42.png) 0 -704px no-repeat}
+.ntes-nav-logined{border-bottom:0 none;box-shadow:none}
+.ntes-nav-select-pop,.ntes-nav-loginframe-pop{left:auto;right:0}
+.ntes-nav-app .ntes-nav-select-pop{left:0;right:auto}
+.ntes-nav-entry-kaola{width:54px;background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png24.png);_background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png8.png);background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029.svg),none;background-position:0 0;background-repeat:no-repeat}
+.ntes-nav-entry-lofter{width:46px;background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png24.png);_background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png8.png);background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029.svg),none;background-position:0 -162px;background-repeat:no-repeat}
+.ntes-nav-entry-study{background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png24.png);_background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png8.png);background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029.svg),none;background-position:0 -184px;background-repeat:no-repeat}
+.ntes-nav-entry-bobo{width:54px;background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png24.png);_background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png8.png);background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029.svg),none;background-position:0 -23px;background-repeat:no-repeat}
+.ntes-nav-entry-mail{background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png24.png);_background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png8.png);background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029.svg),none;background-position:0 -46px;background-repeat:no-repeat}
+.ntes-nav-entry-money{background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png24.png);_background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png8.png);background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029.svg),none;background-position:0 -69px;background-repeat:no-repeat}
+.ntes-nav-entry-cart{background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png24.png);_background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png8.png);background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029.svg),none;background-position:0 -92px;background-repeat:no-repeat}
+.ntes-nav-entry-huatian{background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png24.png);_background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png8.png);background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029.svg),none;background-position:0 -115px;background-repeat:no-repeat;background-position:0 -114px;width:48px}
+.ntes-nav-entry-mobile{background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png24.png);_background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029_png8.png);background-image:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/products_sprites20181029.svg),none;background-position:0 -138px;background-repeat:no-repeat}
+.ntes-nav-inside{float:none;float:right;border:0 none}
+.ntes-nav-inside .ntes-nav-select-title{border:0 none;border-left:1px solid #4d4d4d}
+.ntes-nav-inside .ntes-nav-select-unfold .ntes-nav-select-title,.ntes-nav-inside .ntes-nav-entry:hover{border-left:1px solid #4d4d4d}
+.ntes-nav-inside .ntes-nav-select-title-kaola{padding-left:13px;padding-right:24px}
+.ntes-nav-inside .ntes-nav-select-title-lofter{padding-left:14px;padding-right:10px}
+.ntes-nav-inside .ntes-nav-select-title-study{padding-left:11px;padding-right:13px}
+.ntes-nav-inside .ntes-nav-select-title-bobo{padding-left:16px;padding-right:23px}
+.ntes-nav-inside .ntes-nav-select-title-mail{padding-left:9px;padding-right:15px}
+.ntes-nav-inside .ntes-nav-select-title-money{padding-left:11px;padding-right:14px}
+.ntes-nav-inside .ntes-nav-select-title-cart{padding-left:8px;padding-right:17px}
+.ntes-nav-inside .ntes-nav-select-title-huatian{padding-left:8px;padding-right:14px}
+.ntes-nav-inside .ntes-nav-select-title-register .ntes-nav-select-arr{right:11px}
+.ntes-nav-inside .ntes-nav-mobile-title{padding-left:13px;padding-right:14px;border:0 none;border-left:1px solid #4d4d4d}
+.ntes-nav-login-normal{background:#d60000;border-color:#d60000;-webkit-box-shadow:none;-moz-box-shadow:none;box-shadow:none}
+.ntes-nav-login-active{background:#f70e0e;border-color:#f70e0e}
+.ntes-nav-login-normal,.ntes-nav-login-active{border-bottom:5px solid #d60000;box-shadow:none}
+.ntes-nav-login{width:70px;height:43px}
+.ntes-nav-login-scroll{background:0;border-bottom:0}
+.ntes-nav-login-active{border-color:#f70e0e;background:#f70e0e}
+.ntes-nav-login-title{width:70px}
+.ntes-nav-select-wide .ntes-nav-select-title{padding:0 23px 0 10px}
+.ntes-nav-select-wide .ntes-nav-select-arr{right:11px}
+.ntes-nav-logined{padding:0;border-right:1px solid #444;background:0;height:43px}
+.ntes-nav-logined-userinfo{padding:0 26px 0 11px;border-left:1px solid #4d4d4d}
+.ntes-nav-logined-username{max-width:70px;width:70px;height:40px}
+.ntes-nav-entry-wide{padding:0 12px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-nav .ntes_cnav_logo{margin-left:0}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-nav-main{width:1024px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-nav-index-title{padding:0}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-nav-quick-navigation{margin-right:0}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-content{width:1024px;margin:0 auto;overflow:hidden}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column{float:left;width:95px;border-right:1px solid #f6f6f6}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column li{font:12px/30px "Sim sun"}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column li a,.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column li span{color:#333}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column li h3{margin-bottom:8px;font:16px/30px "Microsoft Yahei"}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column li h3 a{color:#404040}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column li h3 a:hover{color:#f33;text-decoration:none}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column li a:hover{color:#f33;text-decoration:underline}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column.ntes-quicknav-column-1{width:88px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column.ntes-quicknav-column-1 li{padding-left:24px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column.ntes-quicknav-column-2{width:94px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column.ntes-quicknav-column-2 li{padding-left:29px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column.ntes-quicknav-column-3{width:94px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column.ntes-quicknav-column-3 li{padding-left:33px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column.ntes-quicknav-column-4{width:95px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column.ntes-quicknav-column-4 li{padding-left:33px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column.ntes-quicknav-column-5{width:96px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column.ntes-quicknav-column-5 li{padding-left:29px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column.ntes-quicknav-column-6{width:94px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column.ntes-quicknav-column-6 li{padding-left:20px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column.ntes-quicknav-column-7{width:94px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column.ntes-quicknav-column-7 li{padding-left:32px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column.ntes-quicknav-column-8{width:95px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column.ntes-quicknav-column-8 li{padding-left:12px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column.ntes-quicknav-column-9{width:94px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column.ntes-quicknav-column-9 li{padding-left:14px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column.ntes-quicknav-column-10{width:95px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column.ntes-quicknav-column-10 li{padding-left:33px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column.ntes-quicknav-column-11{width:75px;border-right:0}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-quicknav-column.ntes-quicknav-column-11 li{padding-left:23px}
+.ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-nav-sitemap a i{margin-right:14px}
+.ntes_nav_wrap .ntes-nav-index-title{padding:0 6px 0 40px}
+.ntes_nav_wrap .ntes-nav-quick-navigation{width:68px;float:right;border-left:1px solid #444;margin-right:40px}
+.ntes_nav_wrap .ntes-nav-quick-navigation a.ntes-nav-quick-navigation-btn{display:block;height:43px}
+.ntes_nav_wrap .ntes-nav-quick-navigation a.ntes-nav-quick-navigation-btn:hover{background:#1e1e1e}
+.ntes_nav_wrap .ntes-nav-quick-navigation a.ntes-nav-quick-navigation-btn:hover .menu1{-webkit-transform:translate(0,-2px);-ms-transform:translate(0,-2px);-o-transform:translate(0,-2px);transform:translate(0,-2px)}
+.ntes_nav_wrap .ntes-nav-quick-navigation a.ntes-nav-quick-navigation-btn:hover .menu3{-webkit-transform:translate(0,2px);-ms-transform:translate(0,2px);-o-transform:translate(0,2px);transform:translate(0,2px)}
+.ntes_nav_wrap .ntes-nav-quick-navigation em{display:block;text-indent:-999em;overflow:hidden;width:28px;height:44px;line-height:0;margin-left:20px}
+.ntes_nav_wrap .ntes-nav-quick-navigation .ntes-nav-quick-navigation-btn span{display:block;float:right;clear:both;width:24px;height:2px;background:#efefef}
+.ntes_nav_wrap .ntes-nav-quick-navigation span.menu1{margin:13px 2px 0;-webkit-transition:-webkit-transform .4s;-o-transition:-o-transform .4s;transition:transform .4s}
+.ntes_nav_wrap .ntes-nav-quick-navigation span.menu2{margin:6px 2px 0}
+.ntes_nav_wrap .ntes-nav-quick-navigation span.menu3{margin:6px 2px 0;-webkit-transition:-webkit-transform .4s;-o-transition:-o-transform .4s;transition:transform .4s}
+.ntes_nav_wrap .ntes-nav-quick-navigation .ntes-nav-quick-navigation-active,.ntes_nav_wrap .ntes-nav-quick-navigation .ntes-nav-quick-navigation-active:hover{background:#1e1e1e}
+.ntes_nav_wrap .ntes-nav-quick-navigation .ntes-nav-quick-navigation-active em,.ntes_nav_wrap .ntes-nav-quick-navigation .ntes-nav-quick-navigation-active:hover em{background:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/menu.png) -1px 7px no-repeat;background:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/menu.png) -300px 7px no-repeat\0;background:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/menu.png) -300px 7px no-repeat\9}
+.ntes_nav_wrap .ntes-nav-quick-navigation .ntes-nav-quick-navigation-active em span,.ntes_nav_wrap .ntes-nav-quick-navigation .ntes-nav-quick-navigation-active:hover em span{opacity:0;display:none\9}
+.ntes_nav_wrap .ntes-nav-quick-navigation .ntes-nav-quick-navigation-active em{-moz-animation:movemenu 300ms steps(10) forwards;-webkit-animation:movemenu 300ms steps(10) forwards;animation:movemenu 300ms steps(10) forwards}
+.ntes_nav_wrap .ntes-nav-quick-navigation .ntes-nav-quick-navigation-init .menu1{-moz-animation:menu 800ms ease 0s 2;-webkit-animation:menu 800ms ease 0s 2;animation:menu 800ms ease 0s 2}
+.ntes_nav_wrap .ntes-nav-quick-navigation .ntes-nav-quick-navigation-init .menu2{-moz-animation:menu 800ms ease .16s 2;-webkit-animation:menu 800ms ease .16s 2;animation:menu 800ms ease .16s 2}
+.ntes_nav_wrap .ntes-nav-quick-navigation .ntes-nav-quick-navigation-init .menu3{-moz-animation:menu 800ms ease .32s 2;-webkit-animation:menu 800ms ease .32s 2;animation:menu 800ms ease .32s 2}
+.ntes_nav_wrap .ntes-quicknav-pop{display:block;display:none;position:fixed;left:0;right:0;top:43px;-moz-box-shadow:0 0 2px 3px rgba(4,0,0,0.08);-webkit-box-shadow:0 0 2px 3px rgba(4,0,0,0.08);box-shadow:0 0 2px 3px rgba(4,0,0,0.08)}
+.ntes_nav_wrap .ntes-quicknav-list{padding-top:22px;border-bottom:1px solid #cdcdcd;border-left:1px solid #cdcdcd;background:#fff}
+.ntes_nav_wrap .ntes-quicknav-content{width:1200px;margin:0 auto;overflow:hidden}
+.ntes_nav_wrap .ntes-quicknav-column{float:left;width:107px;border-right:1px solid #f6f6f6}
+.ntes_nav_wrap .ntes-quicknav-column li{font:12px/30px "Sim sun"}
+.ntes_nav_wrap .ntes-quicknav-column li a,.ntes_nav_wrap .ntes-quicknav-column li span{color:#333}
+.ntes_nav_wrap .ntes-quicknav-column li h3{margin-bottom:8px;font:16px/30px "Microsoft Yahei"}
+.ntes_nav_wrap .ntes-quicknav-column li h3 a{color:#404040}
+.ntes_nav_wrap .ntes-quicknav-column li h3 a:hover{color:#f33;text-decoration:none}
+.ntes_nav_wrap .ntes-quicknav-column li a:hover{color:#f33;text-decoration:underline}
+.ntes_nav_wrap .ntes-quicknav-column.ntes-quicknav-column-1{width:98px}
+.ntes_nav_wrap .ntes-quicknav-column.ntes-quicknav-column-1 li{padding-left:33px}
+.ntes_nav_wrap .ntes-quicknav-column.ntes-quicknav-column-2{width:110px}
+.ntes_nav_wrap .ntes-quicknav-column.ntes-quicknav-column-2 li{padding-left:37px}
+.ntes_nav_wrap .ntes-quicknav-column.ntes-quicknav-column-3{width:110px}
+.ntes_nav_wrap .ntes-quicknav-column.ntes-quicknav-column-3 li{padding-left:40px}
+.ntes_nav_wrap .ntes-quicknav-column.ntes-quicknav-column-4{width:110px}
+.ntes_nav_wrap .ntes-quicknav-column.ntes-quicknav-column-4 li{padding-left:41px}
+.ntes_nav_wrap .ntes-quicknav-column.ntes-quicknav-column-5{width:109px}
+.ntes_nav_wrap .ntes-quicknav-column.ntes-quicknav-column-5 li{padding-left:40px}
+.ntes_nav_wrap .ntes-quicknav-column.ntes-quicknav-column-6{width:109px}
+.ntes_nav_wrap .ntes-quicknav-column.ntes-quicknav-column-6 li{padding-left:35px}
+.ntes_nav_wrap .ntes-quicknav-column.ntes-quicknav-column-7{width:109px}
+.ntes_nav_wrap .ntes-quicknav-column.ntes-quicknav-column-7 li{padding-left:39px}
+.ntes_nav_wrap .ntes-quicknav-column.ntes-quicknav-column-8{width:109px}
+.ntes_nav_wrap .ntes-quicknav-column.ntes-quicknav-column-8 li{padding-left:18px}
+.ntes_nav_wrap .ntes-quicknav-column.ntes-quicknav-column-9{width:109px}
+.ntes_nav_wrap .ntes-quicknav-column.ntes-quicknav-column-9 li{padding-left:18px}
+.ntes_nav_wrap .ntes-quicknav-column.ntes-quicknav-column-10{width:109px}
+.ntes_nav_wrap .ntes-quicknav-column.ntes-quicknav-column-10 li{padding-left:40px}
+.ntes_nav_wrap .ntes-quicknav-column.ntes-quicknav-column-11{width:108px;border-right:0}
+.ntes_nav_wrap .ntes-quicknav-column.ntes-quicknav-column-11 li{padding-left:35px}
+.ntes_nav_wrap .ntes-nav-sitemap{clear:both;padding-top:17px;padding-bottom:27px;overflow:hidden;font:12px/20px "Sim sun"}
+.ntes_nav_wrap .ntes-nav-sitemap a{float:right;color:#333;text-align:right}
+.ntes_nav_wrap .ntes-nav-sitemap a i{float:right;width:15px;height:15px;margin:2px 0 0 4px;background:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/nav_sprite_v42.png) 0 -689px no-repeat;_background:url(https://static.ws.126.net/f2e/modules/ne2015/common-nav/images/nav_sprite_ie6_v42.png) 0 -689px no-repeat}
+.ntes_nav_wrap .ntes-nav-sitemap a:hover,.ntes_nav_wrap .ntes-nav-sitemap a:visited{color:#333}
+.ua-ios .ntes-nav-quick-navigation{display:none}
+.ua-ios .ntes_nav_wrap.ntes-nav-wrap-resize1024 .ntes-nav-main{width:944px}
+.ua-ios .ntes-nav-entry-huatian{background-position:0 -114px}
+   </style>
+   <script _keep="true" src="https://urswebzj.nosdn.127.net/webzj_cdn101/message.js" type="text/javascript">
+   </script>
+   <script>
+    if((/_touchall=1/.test(location.search)||!/auto|house|home|bbs|blog/.test(location.host))&&!/\/dy.163.com\/v2/.test(location.href)&&!(document.documentElement&&document.documentElement.getAttribute("phone"))&&!/163.com\/keywords\//.test(location.href)&&/163\.com/.test(location.host)&&!/_pc=1/.test(location.search)&&/android.*?mobile|ipod|blackberry|bb\d+|phone/i.test(navigator.userAgent))document.write('<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/><div style="position:fixed;width:100%;height:100%;background:#fff"><div style="position:absolute;top:50%;left:0;width:100%;height:40px;margin-top:-40px;text-align:center;background:url(//static.ws.126.net/utf8/endpage/image/loading.gif) no-repeat top center;padding-top:40px;color:#666">页面加载中 ...</div></div><script src="https://static.ws.126.net/163/f2e/touchall/touchall_20200417.js?t=1107"'+' defer><'+'/script><plaintext style="display:none">');
+   </script>
+   <meta content="0" http-equiv="Expires"/>
+   <meta content="网易科技,通信新闻" name="keywords"/>
+   <meta content="网易科技,通信新闻" name="description"/>
+   <meta content="index, follow" name="robots"/>
+   <meta content="index, follow" name="googlebot"/>
+   <link href="//static.ws.126.net/f2e/tech/article_list/article_list.1251422.css" rel="stylesheet"/>
+   <base target="_blank"/>
+   <!-- 广告样式 -->
+   <style>
+    .channel_relative_2016{
+    position:relative;
+    line-height: 0px;
+}
+.channel_relative_2016_lh{
+    line-height: 0px;
+}
+.channel_ad_2016{
+    height: 17px;
+    display:none;
+    background: rgba(0,0,0,0.6);
+    color: #fff;
+    border-radius: 0 8px 0px 0px;
+    line-height: 17px;
+    width: 30px;
+    text-align: left;
+    overflow: hidden;
+    font-size: 12px;
+    font-family: Arial;
+    position:absolute;
+    left:0;
+    bottom:0;
+    z-index:3;
+}
+.channel_ad_text_2016{
+    position: absolute;
+    right: 1px;
+    bottom: -2px;
+    color: #999999;
+    z-index:3;
+    font-size: 12px;
+    font-family: Arial;
+   display:none;
+  line-height: 18px;
+}
+  .idx_main,.rg_ad {position: relative}
+.channel_relative_2016 .channel_ad_2016,.channel_relative_2016 .channel_ad_text_2016,.idx_main .channel_ad_2016,.rg_ad .channel_ad_2016{
+    display: inline-block;
+}
+   </style>
+   <script charset="gb2312" src="//static.ws.126.net/cnews/js/ntes_jslib_1.x.js" type="text/javascript">
+   </script>
+  </meta>
+ </head>
+ <body>
+  <div class="article_list_wrap" id="article_list_wrap">
+   <!-- 公共导航头 -->
+   <link href="https://static.ws.126.net/163/f2e/commonnav2019/css/commonnav_headcss-fad753559b.css" rel="stylesheet"/>
+   <!-- urs -->
+   <script _keep="true" src="https://urswebzj.nosdn.127.net/webzj_cdn101/message.js" type="text/javascript">
+   </script>
+   <div class="ntes_nav_wrap" id="js_N_NTES_wrap">
+    <div class="ntes-nav" id="js_N_nav">
+     <div class="ntes-nav-main clearfix">
+      <div class="c-fl" id="js_N_nav_left">
+       <a class="ntes-nav-index-title ntes-nav-entry-wide c-fl" href="https://www.163.com/" title="网易首页">
+        网易首页
+       </a>
+       <!-- 应用 -->
+       <div class="js_N_navSelect ntes-nav-select ntes-nav-select-wide ntes-nav-app c-fl">
+        <a class="ntes-nav-select-title ntes-nav-entry-bgblack JS_NTES_LOG_FE" href="https://www.163.com/#f=topnav">
+         应用
+         <em class="ntes-nav-select-arr">
+         </em>
+        </a>
+        <div class="ntes-nav-select-pop">
+         <ul class="ntes-nav-select-list clearfix">
+          <li>
+           <a href="https://m.163.com/newsapp/#f=topnav">
+            <span>
+             <em class="ntes-nav-app-newsapp">
+              网易新闻
+             </em>
+            </span>
+           </a>
+          </li>
+          <li>
+           <a href="https://open.163.com/#f=topnav">
+            <span>
+             <em class="ntes-nav-app-open">
+              网易公开课
+             </em>
+            </span>
+           </a>
+          </li>
+          <li>
+           <a href="https://hongcai.163.com/?from=pcsy-button">
+            <span>
+             <em class="ntes-nav-app-hongcai">
+              网易红彩
+             </em>
+            </span>
+           </a>
+          </li>
+          <li>
+           <a href="https://u.163.com/aosoutbdbd8">
+            <span>
+             <em class="ntes-nav-app-yanxuan">
+              网易严选
+             </em>
+            </span>
+           </a>
+          </li>
+          <li>
+           <a href="https://mail.163.com/client/dl.html?from=mail46">
+            <span>
+             <em class="ntes-nav-app-mail">
+              邮箱大师
+             </em>
+            </span>
+           </a>
+          </li>
+          <li class="last">
+           <a href="https://study.163.com/client/download.htm?from=163app&amp;utm_source=163.com&amp;utm_medium=web_app&amp;utm_campaign=business">
+            <span>
+             <em class="ntes-nav-app-study">
+              网易云课堂
+             </em>
+            </span>
+           </a>
+          </li>
+         </ul>
+        </div>
+       </div>
+      </div>
+      <div class="c-fr">
+       <!-- 片段开始 -->
+       <div class="ntes-nav-quick-navigation">
+        <a class="ntes-nav-quick-navigation-btn" id="js_N_ntes_nav_quick_navigation_btn" rel="noreferrer" target="_self">
+         <em>
+          快速导航
+          <span class="menu1">
+          </span>
+          <span class="menu2">
+          </span>
+          <span class="menu3">
+          </span>
+         </em>
+        </a>
+        <div class="ntes-quicknav-pop" id="js_N_ntes_quicknav_pop">
+         <div class="ntes-quicknav-list">
+          <div class="ntes-quicknav-content">
+           <ul class="ntes-quicknav-column ntes-quicknav-column-1">
+            <li>
+             <h3>
+              <a href="https://news.163.com">
+               新闻
+              </a>
+             </h3>
+            </li>
+            <li>
+             <a href="https://news.163.com/domestic">
+              国内
+             </a>
+            </li>
+            <li>
+             <a href="https://news.163.com/world">
+              国际
+             </a>
+            </li>
+            <li>
+             <a href="https://news.163.com/special/wangsansanhome/">
+              王三三
+             </a>
+            </li>
+           </ul>
+           <ul class="ntes-quicknav-column ntes-quicknav-column-2">
+            <li>
+             <h3>
+              <a href="https://sports.163.com">
+               体育
+              </a>
+             </h3>
+            </li>
+            <li>
+             <a href="https://sports.163.com/nba">
+              NBA
+             </a>
+            </li>
+            <li>
+             <a href="https://sports.163.com/cba">
+              CBA
+             </a>
+            </li>
+            <li>
+             <a href="https://sports.163.com/allsports">
+              综合
+             </a>
+            </li>
+            <li>
+             <a href="https://sports.163.com/zc">
+              中超
+             </a>
+            </li>
+            <li>
+             <a href="https://sports.163.com/world">
+              国际足球
+             </a>
+            </li>
+            <li>
+             <a href="https://sports.163.com/yc">
+              英超
+             </a>
+            </li>
+            <li>
+             <a href="https://sports.163.com/xj">
+              西甲
+             </a>
+            </li>
+            <li>
+             <a href="https://sports.163.com/yj">
+              意甲
+             </a>
+            </li>
+           </ul>
+           <ul class="ntes-quicknav-column ntes-quicknav-column-3">
+            <li>
+             <h3>
+              <a href="https://ent.163.com">
+               娱乐
+              </a>
+             </h3>
+            </li>
+            <li>
+             <a href="https://ent.163.com/star">
+              明星
+             </a>
+            </li>
+            <li>
+             <a href="https://ent.163.com/movie">
+              电影
+             </a>
+            </li>
+            <li>
+             <a href="https://ent.163.com/tv">
+              电视
+             </a>
+            </li>
+            <li>
+             <a href="https://ent.163.com/music">
+              音乐
+             </a>
+            </li>
+            <li>
+             <a href="https://ent.163.com/special/fmgs/">
+              封面故事
+             </a>
+            </li>
+           </ul>
+           <ul class="ntes-quicknav-column ntes-quicknav-column-4">
+            <li>
+             <h3>
+              <a href="https://money.163.com">
+               财经
+              </a>
+             </h3>
+            </li>
+            <li>
+             <a href="https://money.163.com/stock">
+              股票
+             </a>
+            </li>
+            <li>
+             <a href="https://money.163.com/special/caijingyuanchuang/">
+              原创
+             </a>
+            </li>
+            <li>
+             <a href="https://money.163.com/special/wycjzk-pc/">
+              智库
+             </a>
+            </li>
+           </ul>
+           <ul class="ntes-quicknav-column ntes-quicknav-column-5">
+            <li>
+             <h3>
+              <a href="https://auto.163.com">
+               汽车
+              </a>
+             </h3>
+            </li>
+            <li>
+             <a href="https://auto.163.com/buy">
+              购车
+             </a>
+            </li>
+            <li>
+             <a href="http://product.auto.163.com">
+              车型库
+             </a>
+            </li>
+           </ul>
+           <ul class="ntes-quicknav-column ntes-quicknav-column-6">
+            <li>
+             <h3>
+              <a href="https://tech.163.com">
+               科技
+              </a>
+             </h3>
+            </li>
+            <li>
+             <a href="https://tech.163.com/smart/">
+              网易智能
+             </a>
+            </li>
+            <li>
+             <a href="https://tech.163.com/special/S1554800475317/">
+              原创
+             </a>
+            </li>
+            <li>
+             <a href="https://tech.163.com/it">
+              IT
+             </a>
+            </li>
+            <li>
+             <a href="https://tech.163.com/internet">
+              互联网
+             </a>
+            </li>
+            <li>
+             <a href="https://tech.163.com/telecom/">
+              通信
+             </a>
+            </li>
+           </ul>
+           <ul class="ntes-quicknav-column ntes-quicknav-column-7">
+            <li>
+             <h3>
+              <a href="https://fashion.163.com">
+               时尚
+              </a>
+             </h3>
+            </li>
+            <li>
+             <a href="https://fashion.163.com/art">
+              艺术
+             </a>
+            </li>
+            <li>
+             <a href="https://travel.163.com">
+              旅游
+             </a>
+            </li>
+           </ul>
+           <ul class="ntes-quicknav-column ntes-quicknav-column-8">
+            <li>
+             <h3>
+              <a href="https://mobile.163.com">
+               手机
+              </a>
+              <span>
+               /
+              </span>
+              <a href="https://digi.163.com/">
+               数码
+              </a>
+             </h3>
+            </li>
+            <li>
+             <a href="https://mobile.163.com/special/jqkj_list/">
+              惊奇科技
+             </a>
+            </li>
+            <li>
+             <a href="https://mobile.163.com/special/cpshi_list/">
+              易评机
+             </a>
+            </li>
+            <li>
+             <a href="https://hea.163.com/">
+              家电
+             </a>
+            </li>
+           </ul>
+           <ul class="ntes-quicknav-column ntes-quicknav-column-9">
+            <li>
+             <h3>
+              <a href="https://house.163.com">
+               房产
+              </a>
+              <span>
+               /
+              </span>
+              <a href="https://home.163.com">
+               家居
+              </a>
+             </h3>
+            </li>
+            <li>
+             <a href="https://bj.house.163.com">
+              北京房产
+             </a>
+            </li>
+            <li>
+             <a href="https://sh.house.163.com">
+              上海房产
+             </a>
+            </li>
+            <li>
+             <a href="https://gz.house.163.com">
+              广州房产
+             </a>
+            </li>
+            <li>
+             <a href="https://xf.house.163.com/">
+              楼盘库
+             </a>
+            </li>
+            <li>
+             <a href="https://designer.home.163.com/search">
+              设计师库
+             </a>
+            </li>
+            <li>
+             <a href="https://photo.home.163.com/">
+              案例库
+             </a>
+            </li>
+           </ul>
+           <ul class="ntes-quicknav-column ntes-quicknav-column-11">
+            <li>
+             <h3>
+              <a href="https://edu.163.com">
+               教育
+              </a>
+             </h3>
+            </li>
+            <li>
+             <a href="https://edu.163.com/liuxue">
+              留学
+             </a>
+            </li>
+            <li>
+             <a href="https://edu.163.com/gaokao">
+              高考
+             </a>
+            </li>
+           </ul>
+           <div class="ntes-nav-sitemap">
+            <a href="https://sitemap.163.com/">
+             <i>
+             </i>
+             查看网易地图
+            </a>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="c-fr">
+        <div class="c-fl" id="js_N_navLoginBefore">
+         <div class="js_loginframe ntes-nav-login ntes-nav-login-normal" id="js_N_navHighlight">
+          <a class="ntes-nav-login-title" href="https://reg.163.com/" id="js_N_nav_login_title">
+           登录
+          </a>
+          <div class="ntes-nav-loginframe-pop" id="js_N_login_wrap">
+           <!--加载登陆组件-->
+          </div>
+         </div>
+         <div class="js_N_navSelect ntes-nav-select ntes-nav-select-wide JS_NTES_LOG_FE c-fl">
+          <a class="ntes-nav-select-title ntes-nav-select-title-register" href="https://mail.163.com/register/index.htm?from=163navi®Page=163">
+           注册免费邮箱
+           <em class="ntes-nav-select-arr">
+           </em>
+          </a>
+          <div class="ntes-nav-select-pop">
+           <ul class="ntes-nav-select-list clearfix" style="width:210px;">
+            <li>
+             <a href="https://reg1.vip.163.com/newReg1/reg?from=new_topnav&amp;utm_source=new_topnav">
+              <span style="width:190px;">
+               注册VIP邮箱（特权邮箱，付费）
+              </span>
+             </a>
+            </li>
+            <li class="last JS_NTES_LOG_FE">
+             <a href="https://mail.163.com/client/dl.html?from=mail46">
+              <span style="width:190px;">
+               免费下载网易官方手机邮箱应用
+              </span>
+             </a>
+            </li>
+           </ul>
+          </div>
+         </div>
+        </div>
+        <div class="c-fl" id="js_N_navLoginAfter" style="display:none">
+         <div class="js_N_navSelect ntes-nav-select ntes-nav-logined JS_NTES_LOG_FE" id="js_N_logined_warp">
+          <a class="ntes-nav-select-title ntes-nav-logined-userinfo">
+           <span class="ntes-nav-logined-username" id="js_N_navUsername">
+           </span>
+           <em class="ntes-nav-select-arr">
+           </em>
+          </a>
+          <div class="ntes-nav-select-pop" id="js_login_suggest_wrap">
+           <ul class="ntes-nav-select-list clearfix" id="js_logined_suggest">
+           </ul>
+          </div>
+         </div>
+         <a class="ntes-nav-entry-wide c-fl" id="js_N_navLogout" target="_self">
+          安全退出
+         </a>
+        </div>
+       </div>
+       <ul class="ntes-nav-inside">
+        <li>
+         <div class="js_N_navSelect ntes-nav-select c-fl">
+          <a class="ntes-nav-mobile-title ntes-nav-entry-bgblack" href="https://www.163.com/newsapp/#f=163nav">
+           <em class="ntes-nav-entry-mobile">
+            移动端
+           </em>
+          </a>
+          <div class="qrcode-img">
+           <a href="https://www.163.com/newsapp/#f=163nav">
+            <img src="//static.ws.126.net/f2e/include/common_nav/images/topapp.jpg"/>
+           </a>
+          </div>
+         </div>
+        </li>
+        <li>
+         <div class="js_N_navSelect ntes-nav-select c-fl">
+          <a class="ntes-nav-select-title ntes-nav-select-title-huatian ntes-nav-entry-bgblack" href="https://open.163.com/#ftopnav0" id="js_love_url">
+           <em class="ntes-nav-entry-huatian">
+            网易公开课
+           </em>
+           <em class="ntes-nav-select-arr">
+           </em>
+           <span class="ntes-nav-msg">
+            <em class="ntes-nav-msg-num">
+            </em>
+           </span>
+          </a>
+          <div class="ntes-nav-select-pop ntes-nav-select-pop-huatian">
+           <ul class="ntes-nav-select-list clearfix">
+            <li>
+             <a href="https://open.163.com/ted/#ftopnav1">
+              <span>
+               TED
+              </span>
+             </a>
+            </li>
+            <li>
+             <a href="https://open.163.com/cuvocw/#ftopnav2">
+              <span>
+               中国大学视频公开课
+              </span>
+             </a>
+            </li>
+            <li>
+             <a href="https://open.163.com/ocw/#ftopnav3">
+              <span>
+               国际名校公开课
+              </span>
+             </a>
+            </li>
+            <li>
+             <a href="https://open.163.com/appreciation/#ftopnav4">
+              <span>
+               赏课·纪录片
+              </span>
+             </a>
+            </li>
+            <li>
+             <a href="https://vip.open.163.com/#ftopnav5">
+              <span>
+               付费精品课程
+              </span>
+             </a>
+            </li>
+            <li>
+             <a href="https://open.163.com/special/School/beida.html#ftopnav6">
+              <span>
+               北京大学公开课
+              </span>
+             </a>
+            </li>
+            <li class="last">
+             <a href="https://open.163.com/newview/movie/courseintro?newurl=ME7HSJR07#ftopnav7">
+              <span>
+               英语课程学习
+              </span>
+             </a>
+            </li>
+           </ul>
+          </div>
+         </div>
+        </li>
+        <li>
+         <div class="js_N_navSelect ntes-nav-select c-fl">
+          <a class="ntes-nav-select-title ntes-nav-select-title-lofter ntes-nav-entry-bgblack" href="https://you.163.com/?from=web_fc_menhu_xinrukou_1" id="js_lofter_icon_url">
+           <em class="ntes-nav-entry-lofter">
+            网易严选
+           </em>
+           <em class="ntes-nav-select-arr">
+           </em>
+           <span class="ntes-nav-msg" id="js_N_navLofterMsg">
+            <em class="ntes-nav-msg-num">
+            </em>
+           </span>
+          </a>
+          <div class="ntes-nav-select-pop ntes-nav-select-pop-lofter">
+           <ul class="ntes-nav-select-list clearfix" id="js_lofter_pop_url">
+            <li>
+             <a href="https://act.you.163.com/act/pub/ABuyLQKNmKmK.html?from=out_ynzy_xinrukou_2">
+              <span>
+               新人特价
+              </span>
+             </a>
+            </li>
+            <li>
+             <a href="https://you.163.com/topic/v1/pub/Pew1KBH9Au.html?from=out_ynzy_xinrukou_3">
+              <span>
+               9.9专区
+              </span>
+             </a>
+            </li>
+            <li>
+             <a href="https://you.163.com/item/newItemRank?from=out_ynzy_xinrukou_4">
+              <span>
+               新品热卖
+              </span>
+             </a>
+            </li>
+            <li>
+             <a href="https://you.163.com/item/recommend?from=out_ynzy_xinrukou_5">
+              <span>
+               人气好物
+              </span>
+             </a>
+            </li>
+            <li>
+             <a href="https://you.163.com/item/list?categoryId=1005000&amp;from=out_ynzy_xinrukou_7">
+              <span>
+               居家生活
+              </span>
+             </a>
+            </li>
+            <li>
+             <a href="https://you.163.com/item/list?categoryId=1010000&amp;from=out_ynzy_xinrukou_8">
+              <span>
+               服饰鞋包
+              </span>
+             </a>
+            </li>
+            <li>
+             <a href="https://you.163.com/item/list?categoryId=1011000&amp;from=out_ynzy_xinrukou_9">
+              <span>
+               母婴亲子
+              </span>
+             </a>
+            </li>
+            <li class="last">
+             <a href="https://you.163.com/item/list?categoryId=1005002&amp;from=out_ynzy_xinrukou_10">
+              <span>
+               美食酒水
+              </span>
+             </a>
+            </li>
+           </ul>
+          </div>
+         </div>
+        </li>
+        <li>
+         <div class="js_N_navSelect ntes-nav-select c-fl">
+          <a class="ntes-nav-select-title ntes-nav-select-title-money ntes-nav-entry-bgblack" href="https://ecard.163.com/">
+           <em class="ntes-nav-entry-money">
+            支付
+           </em>
+           <em class="ntes-nav-select-arr">
+           </em>
+          </a>
+          <div class="ntes-nav-select-pop ntes-nav-select-pop-temp">
+           <ul class="ntes-nav-select-list clearfix">
+            <li>
+             <a href="https://ecard.163.com/#f=topnav">
+              <span>
+               一卡通充值
+              </span>
+             </a>
+            </li>
+            <li>
+             <a href="https://ecard.163.com/script/index#f=topnav">
+              <span>
+               一卡通购买
+              </span>
+             </a>
+            </li>
+            <li>
+             <a href="https://epay.163.com/">
+              <span>
+               我的网易支付
+              </span>
+             </a>
+            </li>
+            <li class="last">
+             <a href="https://globalpay.163.com/home">
+              <span>
+               网易跨境支付
+              </span>
+             </a>
+            </li>
+           </ul>
+          </div>
+         </div>
+        </li>
+        <li>
+         <div class="js_N_navSelect ntes-nav-select c-fl">
+          <a class="ntes-nav-select-title ntes-nav-select-title-mail ntes-nav-entry-bgblack" id="js_mail_url" rel="noreferrer">
+           <em class="ntes-nav-entry-mail">
+            邮箱
+           </em>
+           <em class="ntes-nav-select-arr">
+           </em>
+           <span class="ntes-nav-msg" id="js_N_navMailMsg">
+            <em class="ntes-nav-msg-num" id="js_N_navMailMsgNum">
+            </em>
+           </span>
+          </a>
+          <div class="ntes-nav-select-pop ntes-nav-select-pop-mail">
+           <ul class="ntes-nav-select-list clearfix">
+            <li>
+             <a href="https://email.163.com/#f=topnav">
+              <span>
+               免费邮箱
+              </span>
+             </a>
+            </li>
+            <li>
+             <a href="https://vipmail.163.com/#f=topnav">
+              <span>
+               VIP邮箱
+              </span>
+             </a>
+            </li>
+            <li>
+             <a href="https://qiye.163.com/?from=NetEase163top">
+              <span>
+               企业邮箱
+              </span>
+             </a>
+            </li>
+            <li>
+             <a href="https://mail.163.com/register/index.htm?from=ntes_nav®Page=163">
+              <span>
+               免费注册
+              </span>
+             </a>
+            </li>
+            <li class="last">
+             <a href="https://mail.163.com/dashi/dlpro.html?from=mail46">
+              <span>
+               客户端下载
+              </span>
+             </a>
+            </li>
+           </ul>
+          </div>
+         </div>
+        </li>
+       </ul>
+      </div>
+     </div>
+    </div>
+   </div>
+   <script src="https://static.ws.126.net/163/f2e/commonnav2019/js/commonnav_headjs-8e9e7c8602.js">
+   </script>
+   <div class="common-wrap">
+    <div class="nav-wrap">
+     <!-- 二级导航 -->
+     <div class="N-nav-channel JS_NTES_LOG_FE" data-module-name="xwwzy_11_headdaohang">
+      <a class="first" href="https://news.163.com/">
+       新闻
+      </a>
+      <a href="https://sports.163.com/">
+       体育
+      </a>
+      <a href="https://sports.163.com/nba/">
+       NBA
+      </a>
+      <a href="https://ent.163.com/">
+       娱乐
+      </a>
+      <a href="https://ent.163.com/music/">
+       音乐
+      </a>
+      <a href="https://tech.163.com/game/">
+       游戏
+      </a>
+      <a href="https://money.163.com/">
+       财经
+      </a>
+      <a href="https://money.163.com/stock/">
+       股票
+      </a>
+      <a href="https://auto.163.com/" id="_link_auto">
+       汽车
+      </a>
+      <a href="https://tech.163.com/">
+       科技
+      </a>
+      <a href="https://mobile.163.com/">
+       手机
+      </a>
+      <a href="https://tech.163.com/smart/">
+       智能
+      </a>
+      <a href="https://hea.163.com/">
+       家电
+      </a>
+      <a href="https://fashion.163.com/">
+       时尚
+      </a>
+      <a href="https://v.163.com/">
+       直播
+      </a>
+      <a href="https://culture.163.com/">
+       文化
+      </a>
+      <a href="https://travel.163.com/">
+       旅游
+      </a>
+      <a href="https://house.163.com/" id="houseUrl">
+       房产
+      </a>
+      <a href="https://home.163.com/" id="homeUrl">
+       家居
+      </a>
+      <a href="https://edu.163.com/">
+       教育
+      </a>
+      <a href="https://news.163.com/" id="_link_game">
+       本地
+      </a>
+      <a href="https://jiankang.163.com/">
+       健康
+      </a>
+      <a class="last" href="https://art.163.com/">
+       艺术
+      </a>
+     </div>
+     <!-- 游戏替换为本地，并定向 0310-->
+     <!-- 配置定向城市 -->
+     <script _keep="true" type="text/javascript">
+      var HouseNavBendiTxt = {
+    "province": [
+        {
+            "name": "北京市",
+            "shortName": "北京",
+            "url":"https://bj.news.163.com/"
+        },
+        {
+            "name": "上海市",
+            "shortName": "上海",
+            "url":"https://sh.news.163.com/"
+        },
+        {
+            "name": "天津市",
+            "shortName": "天津",
+            "url":"https://tj.news.163.com/"
+        },
+        {
+            "name": "广东省",
+            "shortName": "广东",
+            "url":"https://gd.news.163.com/"
+        },
+        {
+            "name": "江苏省",
+            "shortName": "江苏",
+            "url":"https://js.news.163.com/"
+        },
+        {
+            "name": "浙江省",
+            "shortName": "浙江",
+            "url":"https://zj.news.163.com/"
+        },
+        {
+            "name": "四川省",
+            "shortName": "四川",
+            "url":"https://sc.news.163.com/"
+        },
+        {
+            "name": "黑龙江省",
+            "shortName": "黑龙江",
+            "url":"https://hlj.news.163.com/"
+        },
+        {
+            "name": "吉林省",
+            "shortName": "吉林",
+            "url":"https://jl.news.163.com/"
+        },
+        {
+            "name": "辽宁省",
+            "shortName": "辽宁",
+            "url":"https://liaoning.news.163.com/"
+        },
+        {
+            "name": "内蒙古自治区",
+            "shortName": "内蒙古",
+            "url":"https://hhht.news.163.com/"
+        },
+        {
+            "name": "河北省",
+            "shortName": "河北",
+            "url":"https://hebei.news.163.com/"
+        },
+        {
+            "name": "河南省",
+            "shortName": "河南",
+            "url":"https://henan.163.com/"
+        },
+        {
+            "name": "山东省",
+            "shortName": "山东",
+            "url":"https://sd.news.163.com/"
+        },
+        {
+            "name": "陕西省",
+            "shortName": "陕西",
+            "url":"https://shanxi.news.163.com/"
+        },
+        {
+            "name": "甘肃省",
+            "shortName": "甘肃",
+            "url":"https://gs.news.163.com/"
+        },
+        {
+            "name": "宁夏回族自治区",
+            "shortName": "宁夏",
+            "url":"https://ningxia.news.163.com/"
+        },
+        {
+            "name": "新疆维吾尔自治区",
+            "shortName": "新疆",
+            "url":"https://xj.news.163.com/"
+        },
+        {
+            "name": "安徽省",
+            "shortName": "安徽",
+            "url":"https://ah.news.163.com/"
+        },
+        {
+            "name": "福建省",
+            "shortName": "福建",
+            "url":"https://fj.news.163.com/"
+        },
+        {
+            "name": "广西壮族自治区",
+            "shortName": "广西",
+            "url":"https://gx.news.163.com/"
+        },
+        {
+            "name": "重庆市",
+            "shortName": "重庆",
+            "url":"https://chongqing.163.com/"
+        },
+        {
+            "name": "湖北省",
+            "shortName": "湖北",
+            "url":"https://hb.news.163.com/"
+        },
+        {
+            "name": "江西省",
+            "shortName": "江西",
+            "url":"https://jx.news.163.com/"
+        },
+        {
+            "name": "海南省",
+            "shortName": "海南",
+            "url":"https://hn.news.163.com/"
+        },
+        {
+            "name": "贵州省",
+            "shortName": "贵州",
+            "url":"https://gz.news.163.com/"
+        },
+        {
+            "name": "云南省",
+            "shortName": "云南",
+            "url":"https://yn.news.163.com/"
+        },
+        {
+            "name": "山西省",
+            "shortName": "山西",
+            "url":"https://sx.news.163.com"
+        },
+        {
+            "name": "西藏自治区",
+            "shortName": "北京",
+            "url":"https://bj.news.163.com/"
+        },
+        {
+            "name": "香港特别行政区",
+            "shortName": "广东",
+            "url":"https://gd.news.163.com/"
+        },
+        {
+            "name": "澳门特别行政区",
+            "shortName": "广东",
+            "url":"https://gd.news.163.com/"
+        },
+        {
+            "name": "台湾省",
+            "shortName": "广东",
+            "url":"https://gd.news.163.com/"
+        },
+        {
+            "name": "天津市",
+            "shortName": "北京",
+            "url":"https://bj.news.163.com/"
+        },
+        {
+            "name": "青海省",
+            "shortName": "北京",
+            "url":"https://bj.news.163.com/"
+        }
+    ],
+    "city": [
+        {
+            "name": "大连市",
+            "shortName": "大连",
+            "url":"https://dl.news.163.com"
+        },
+        {
+            "name": "青岛市",
+            "shortName": "青岛",
+            "url":"https://qingdao.news.163.com"
+        },
+        {
+            "name": "宁波市",
+            "shortName": "宁波",
+            "url":"https://zj.news.163.com/ningbo/"
+        },
+        {
+            "name": "厦门市",
+            "shortName": "厦门",
+            "url":"https://xiamen.news.163.com"
+        },
+        {
+            "name": "深圳市",
+            "shortName": "深圳",
+            "url":"https://shenzhen.news.163.com/"
+        }
+    ],
+    "defalt": {
+            "name": "",
+            "shortName": "本地",
+            "url":"https://news.163.com/"
+        }
+};
+     </script>
+     <script _keep="true" type="text/javascript">
+      (function(){
+                //本地设置定向省份
+                function setBendiName(){
+                    var js_nav_bendi = document.getElementById("_link_game");
+                    var cityname = "";
+                    var cityurl = "";
+                    var _loc = window.localAddress;
+                    if(!js_nav_bendi)
+                        return;
+                    if(HouseNavBendiTxt.city && _loc){
+                        var citylist = HouseNavBendiTxt.city;
+                        var localcity = _loc.city;
+                        for(var i=0;i<citylist.length;i++){
+                            if(citylist[i].name.indexOf(localcity) != -1){
+                                cityname = citylist[i].shortName;
+                                cityurl = citylist[i].url;
+                                break;
+                            }
+                        }
+                    }
+                    if(cityname == "" && cityurl == "" && HouseNavBendiTxt.province && _loc){
+                        var provincelist = HouseNavBendiTxt.province;
+                        var localprovince = _loc.province;
+                        for(var i=0;i<provincelist.length;i++){
+                            if(provincelist[i].name.indexOf(localprovince) != -1){
+                                cityname = provincelist[i].shortName;
+                                cityurl = provincelist[i].url;
+                                break;
+                            }
+                        }
+                    }
+                    if(js_nav_bendi && cityname != "" && cityurl != ""){
+                        js_nav_bendi.innerHTML = cityname;
+                        js_nav_bendi.href = cityurl;
+                    }
+                    if(js_nav_bendi && cityname == "" && cityurl == ""){
+                        js_nav_bendi.innerHTML = "本地";
+                        js_nav_bendi.href = "https://news.163.com";
+                    }
+                }
+                
+                if(window.HouseNavBendiTxt && window.NTESCommonNavigator){
+                    var utils = NTESCommonNavigator.utils;
+                    utils.jsonp("https://ipservice.ws.126.net/locate/api/getLocByIp", {}, function(res){
+                        if(res && res.result){
+                            window.localAddress = res.result;
+                            setBendiName();
+                        }
+                    });
+                }
+            })();
+     </script>
+     <script>
+      setTimeout(function(){if(document.body && document.body.innerHTML.length<170)document.location.href='http://tech.163.com/special/special.html'},50)
+     </script>
+     <!-- channel2019_logo样式 -->
+     <style type="text/css">
+      .channel2019_logo{
+		/*  http://cms-bucket.ws.126.net/2021/0722/b7170bdfp00qwn9qz000xc0008m028kc.png */
+        background: url(http://cms-bucket.ws.126.net/2022/0401/50eee44fp00r9nl6s003mc0008m028kc.png) no-repeat !important;
+		width: 152px !important;
+		height: 37px !important;
+		display: block !important;
+		float: left!important;
+	}
+	/*新闻*/
+	.channel2019_news_logo{
+		background-position: 0px 4px !important;
+	}
+	/*科技*/
+	.channel2019_tech_logo{
+		background-position: 0px -96px !important;
+    	
+	}
+	/*手机*/
+	.channel2019_mobile_logo{
+		background-position: 0px -196px !important;
+		
+	}
+	/*数码*/
+	.channel2019_digi_logo{
+		background-position: 0px -296px !important;
+    	
+	}
+	/*新闻学院*/
+	.channel2019_college_logo{
+		background-position: 0px -396px !important;
+		width: 269px !important;
+	}
+	/*政务*/
+	.channel2019_gov_logo{
+		background-position: 0px -496px !important;
+	}
+	/*军事*/
+	.channel2019_war_logo{
+		background-position: 0px 0px !important;
+    	height: 33px !important;
+	}
+	/*航空*/
+	.channel2019_air_logo{
+		background-position: 0px 0px !important;
+    	height: 33px !important;
+	}
+   /*新闻排行榜*/
+	.channel2019_newsrank_logo{
+		background-position: 0px 0px !important;
+    	height: 33px !important;
+	}
+  	/*新闻图片*/
+	.channel2019_newsphoto_logo{
+		background-position: 0px -2200px !important;
+      	width: 213px !important;
+    	height: 33px !important;
+	}
+	/*体育*/
+	.channel2019_sports_logo{
+		background-position: 0px -796px !important;
+	}
+  	/*体育二级页*/
+	.channel2019_sportssub_logo{
+		height: 33px !important;
+		background-position: 0px -800px !important;
+	}
+	/*娱乐*/
+	.channel2019_ent_logo{
+		background-position: 0px -896px !important;
+	}
+	/*音乐*/
+	.channel2019_music_logo{
+		background-position: 0px -1000px !important;
+    	height: 32px !important;
+	}
+	/*时尚*/
+	.channel2019_fashion_logo{
+		background-position: 0px -1100px !important;
+		height: 32px !important;
+	}
+	/*女人*/
+	.channel2019_lady_logo{
+		background-position: 0px -1196px !important;
+	}
+	/*财经*/
+	.channel2019_money_logo{
+		background-position: 0px -1300px !important;
+	}
+    /*手机图片*/
+	.channel2019_mobilephoto_logo{
+		background-position: 0px -2300px !important;
+		width: 213px !important;
+    	height: 33px !important;
+	}
+	/*汽车*/
+	.channel2019_auto_logo{
+		background-position: 0px -1396px !important;
+	}
+	/*旅游*/
+	.channel2019_travel_logo{
+		background-position: 0px -1496px !important;
+	}
+	/*健康*/
+	.channel2019_jiankang_logo{
+		background-position: 0px -1596px !important;
+	}
+	/*教育*/
+	.channel2019_edu_logo{
+		background-position: 0px -1696px !important;
+	}
+	/*艺术*/
+	.channel2019_art_logo{
+		background-position: 0px -1796px !important;
+	}
+	/*亲子*/
+	.channel2019_baby_logo{
+		background-position: 0px -1896px !important;
+	}
+	/*双创*/
+	.channel2019_shuangchuang_logo{
+		background-position: 0px -1996px !important;
+	}
+	/*酒香*/
+	.channel2019_jiu_logo{
+		background-position: 0px -2096px !important;
+	}
+  	/*游戏*/
+	.channel2019_game_logo{
+		background-position: 0px -2400px !important;
+	}
+    /*房产*/
+	.channel2019_house_logo{
+		background-position: 0px -2496px !important;
+	}
+    /*家居*/
+	.channel2019_home_logo{
+		background-position: 0px -2596px !important;
+	}
+      /*家电*/
+	.channel2019_jiadian_logo{
+		background-position: 0px -2699px !important;
+	}
+     </style>
+     <style>
+      .channel h1{width: auto;height: auto;margin-top: 16px;}
+     </style>
+     <div class="channel" id="channel">
+      <div class="clearfix">
+       <h1>
+        <a class="channel2019_logo channel2019_tech_logo" href="https://tech.163.com/" name="top">
+        </a>
+       </h1>
+       <span class="left page-name">
+        5G
+       </span>
+       <span class="left bread-pieces">
+        <a href="https://www.163.com/">
+         网易
+        </a>
+        &gt;
+        <a href="https://tech.163.com/">
+         网易科技
+        </a>
+        &gt; 5G
+       </span>
+       <!-- 
+     <span class="left" style="position: relative;">
+     <div style="width: 300px; position: absolute; z-index: 10; top: 0pt; left: 0pt;"><a target="_blank" href="http://g.163.com/a?CID=12191&amp;Values=3779886623&amp;Redirect=http://as.kejet.net/afaclick?u/NzM0RTg0N0NDQUY5NTg4/o/MEU4NUU2NkVDRDlDNDk1/m/RERCNDI3Rjg1NjBGRUNB?http://www.189.cn/shuangjie/tianyi.html"><img height="30" border="0" width="300" src="http://img1.126.net/channel4/011095/30030_0104.jpg"></a></div>
+     </span> 
+    -->
+       <div class="top_search">
+        <form action="http://news.yodao.com/search" id="formtop" method="get" name="nisearch_top" target="_blank">
+         <input name="keyfrom" type="hidden" value="tech.163"/>
+         <input name="suser" type="hidden" value="user163"/>
+         <input name="ue" type="hidden" value="gbk"/>
+         <div class="search-input-area">
+          <span class="hidden">
+           搜索
+          </span>
+          <input class="textBox" id="searchInput_top" name="q" onfocus="this.value=''" type="text" value="请输入关键词"/>
+          <input class="search-logo" id="sb_form_go" name="Submit" tabindex="0" title="搜索" type="submit" value=""/>
+          <!--<span class="search-logo"></span>-->
+         </div>
+         <noscript>
+          &amp;lt;select name="site" class="left"&amp;gt;
+          &amp;lt;option value="网易" selected="selected"&amp;gt;新闻&amp;lt;/option&amp;gt;
+          &amp;lt;option value=""&amp;gt;网页&amp;lt;/option&amp;gt;
+          &amp;lt;/select&amp;gt;
+         </noscript>
+         <div class="left" id="divSelect">
+          <input id="siteName" name="site" type="hidden" value="网易"/>
+         </div>
+         <!--<input type="submit" name="Submit" value="搜索" class="btn">-->
+         <input id="in" name="in" type="hidden" value="page"/>
+        </form>
+       </div>
+      </div>
+      <!--科技导航-->
+      <div class="nav-channel clearfix">
+       <div class="nav">
+        <div class="nav-green">
+         <a class="first" href="https://tech.163.com/">
+          首页
+         </a>
+         <a href="https://tech.163.com/smart/">
+          智能
+         </a>
+         <a href="https://tech.163.com/internet/">
+          互联网
+         </a>
+         <a class="current" href="https://tech.163.com/5g/">
+          5G
+         </a>
+         <a href="https://tech.163.com/telecom/">
+          通信
+         </a>
+         <a href="https://tech.163.com/it/">
+          IT
+         </a>
+         <a href="https://tech.163.com/special/techscience/">
+          科学
+         </a>
+         <a href="https://mobile.163.com/">
+          手机
+         </a>
+         <a href="https://digi.163.com/">
+          数码
+         </a>
+         <a href="https://tech.163.com/special/metaverse_2022/">
+          元宇宙
+         </a>
+         <a href="https://hea.163.com/">
+          家电
+         </a>
+         <a href="https://tech.163.com/special/S1554800475317/">
+          原创精选
+         </a>
+        </div>
+       </div>
+      </div>
+     </div>
+     <style>
+      .nav-channel .nav .current,.nav-channel .nav a{width: 78px;}
+     </style>
+    </div>
+    <div class="area clearfix">
+     <div class="left w620">
+      <ul class="newsList" id="news-flow-content">
+       <li>
+        <div class="titleBar clearfix">
+         <h3 class="bigsize">
+          <a href="https://www.163.com/dy/article/KE6CCTPR05118HA4.html">
+           三年三次「破局」，江原科技如何打通国产AI芯片
+          </a>
+         </h3>
+        </div>
+        <div class="clearfix">
+         <a class="newsList-img" href="https://www.163.com/dy/article/KE6CCTPR05118HA4.html">
+          <img alt="三年三次「破局」，江原科技如何打通国产AI芯片" height="140" src="https://nimg.ws.126.net/?url=http%3A%2F%2Fbjnewsrec-cv.ws.126.net%2Flittle22070ae9f4cj00t5lsno000td000kk00dpg.jpg&amp;thumbnail=200y140&amp;quality=100&amp;type=jpg" width="200"/>
+         </a>
+         <div class="newsDigest">
+          <p>
+          </p>
+         </div>
+        </div>
+        <div class="newsBottom clearfix">
+         <p class="shareBox">
+          <span class="sina" onclick="sharethis('sina','https://www.163.com/dy/article/KE6CCTPR05118HA4.html','三年三次「破局」，江原科技如何打通国产AI芯片','http://bjnewsrec-cv.ws.126.net/little22070ae9f4cj00t5lsno000td000kk00dpg.jpg');">
+           sina
+          </span>
+          <span class="qqZone" onclick="sharethis('qqZone','https://www.163.com/dy/article/KE6CCTPR05118HA4.html','三年三次「破局」，江原科技如何打通国产AI芯片','http://bjnewsrec-cv.ws.126.net/little22070ae9f4cj00t5lsno000td000kk00dpg.jpg');">
+           qqZone
+          </span>
+          <span class="renren" onclick="sharethis('rr','https://www.163.com/dy/article/KE6CCTPR05118HA4.html','三年三次「破局」，江原科技如何打通国产AI芯片','http://bjnewsrec-cv.ws.126.net/little22070ae9f4cj00t5lsno000td000kk00dpg.jpg');">
+           renren
+          </span>
+          <span class="ydCloud" onclick="sharethis('ydCloud','https://www.163.com/dy/article/KE6CCTPR05118HA4.html','三年三次「破局」，江原科技如何打通国产AI芯片','http://bjnewsrec-cv.ws.126.net/little22070ae9f4cj00t5lsno000td000kk00dpg.jpg');">
+           ydCloud
+          </span>
+          <a class="commentCount" data-docid="KE6CCTPR05118HA4" href="https://comment.tie.163.com/KE6CCTPR05118HA4.html">
+           0
+          </a>
+         </p>
+         <p class="sourceDate">
+          <span>
+           雷峰网
+          </span>
+          2025-11-12 17:58:24
+         </p>
+        </div>
+       </li>
+       <li>
+        <div class="titleBar clearfix">
+         <h3 class="bigsize">
+          <a href="https://www.163.com/dy/article/KE68REM20511B8LM.html">
+           中国芯片远赴沙特：商汤计划以国产芯打造当地建
+          </a>
+         </h3>
+        </div>
+        <div class="clearfix">
+         <a class="newsList-img" href="https://www.163.com/dy/article/KE68REM20511B8LM.html">
+          <img alt="中国芯片远赴沙特：商汤计划以国产芯打造当地建" height="140" src="https://nimg.ws.126.net/?url=http%3A%2F%2Fbjnewsrec-cv.ws.126.net%2Flittle417f77c4a95j00t5lv2c002ld000u000mfg.jpg&amp;thumbnail=200y140&amp;quality=100&amp;type=jpg" width="200"/>
+         </a>
+         <div class="newsDigest">
+          <p>
+          </p>
+         </div>
+        </div>
+        <div class="newsBottom clearfix">
+         <p class="shareBox">
+          <span class="sina" onclick="sharethis('sina','https://www.163.com/dy/article/KE68REM20511B8LM.html','中国芯片远赴沙特：商汤计划以国产芯打造当地建','http://bjnewsrec-cv.ws.126.net/little417f77c4a95j00t5lv2c002ld000u000mfg.jpg');">
+           sina
+          </span>
+          <span class="qqZone" onclick="sharethis('qqZone','https://www.163.com/dy/article/KE68REM20511B8LM.html','中国芯片远赴沙特：商汤计划以国产芯打造当地建','http://bjnewsrec-cv.ws.126.net/little417f77c4a95j00t5lv2c002ld000u000mfg.jpg');">
+           qqZone
+          </span>
+          <span class="renren" onclick="sharethis('rr','https://www.163.com/dy/article/KE68REM20511B8LM.html','中国芯片远赴沙特：商汤计划以国产芯打造当地建','http://bjnewsrec-cv.ws.126.net/little417f77c4a95j00t5lv2c002ld000u000mfg.jpg');">
+           renren
+          </span>
+          <span class="ydCloud" onclick="sharethis('ydCloud','https://www.163.com/dy/article/KE68REM20511B8LM.html','中国芯片远赴沙特：商汤计划以国产芯打造当地建','http://bjnewsrec-cv.ws.126.net/little417f77c4a95j00t5lv2c002ld000u000mfg.jpg');">
+           ydCloud
+          </span>
+          <a class="commentCount" data-docid="KE68REM20511B8LM" href="https://comment.tie.163.com/KE68REM20511B8LM.html">
+           2
+          </a>
+         </p>
+         <p class="sourceDate">
+          <span>
+           IT之家
+          </span>
+          2025-11-12 16:56:20
+         </p>
+        </div>
+       </li>
+       <li>
+        <div class="titleBar clearfix">
+         <h3 class="bigsize">
+          <a href="https://www.163.com/dy/article/KE64I2I20511B8LM.html">
+           高通骁龙8 Gen 5芯片核心信息曝光：与骁龙8 Eli
+          </a>
+         </h3>
+        </div>
+        <div class="clearfix">
+         <a class="newsList-img" href="https://www.163.com/dy/article/KE64I2I20511B8LM.html">
+          <img alt="高通骁龙8 Gen 5芯片核心信息曝光：与骁龙8 Eli" height="140" src="https://nimg.ws.126.net/?url=http%3A%2F%2Fbjnewsrec-cv.ws.126.net%2Flittle56175e82570j00t5lrk7003md0013o00m8g.jpg&amp;thumbnail=200y140&amp;quality=100&amp;type=jpg" width="200"/>
+         </a>
+         <div class="newsDigest">
+          <p>
+          </p>
+         </div>
+        </div>
+        <div class="newsBottom clearfix">
+         <p class="shareBox">
+          <span class="sina" onclick="sharethis('sina','https://www.163.com/dy/article/KE64I2I20511B8LM.html','高通骁龙8 Gen 5芯片核心信息曝光：与骁龙8 Eli','http://bjnewsrec-cv.ws.126.net/little56175e82570j00t5lrk7003md0013o00m8g.jpg');">
+           sina
+          </span>
+          <span class="qqZone" onclick="sharethis('qqZone','https://www.163.com/dy/article/KE64I2I20511B8LM.html','高通骁龙8 Gen 5芯片核心信息曝光：与骁龙8 Eli','http://bjnewsrec-cv.ws.126.net/little56175e82570j00t5lrk7003md0013o00m8g.jpg');">
+           qqZone
+          </span>
+          <span class="renren" onclick="sharethis('rr','https://www.163.com/dy/article/KE64I2I20511B8LM.html','高通骁龙8 Gen 5芯片核心信息曝光：与骁龙8 Eli','http://bjnewsrec-cv.ws.126.net/little56175e82570j00t5lrk7003md0013o00m8g.jpg');">
+           renren
+          </span>
+          <span class="ydCloud" onclick="sharethis('ydCloud','https://www.163.com/dy/article/KE64I2I20511B8LM.html','高通骁龙8 Gen 5芯片核心信息曝光：与骁龙8 Eli','http://bjnewsrec-cv.ws.126.net/little56175e82570j00t5lrk7003md0013o00m8g.jpg');">
+           ydCloud
+          </span>
+          <a class="commentCount" data-docid="KE64I2I20511B8LM" href="https://comment.tie.163.com/KE64I2I20511B8LM.html">
+           5
+          </a>
+         </p>
+         <p class="sourceDate">
+          <span>
+           IT之家
+          </span>
+          2025-11-12 15:41:19
+         </p>
+        </div>
+       </li>
+       <li>
+        <div class="titleBar clearfix">
+         <h3 class="bigsize">
+          <a href="https://www.163.com/dy/article/KE5MQ4050531PW97.html">
+           ASML亮相进博：展出两款新型光刻机！赋能“2D微
+          </a>
+         </h3>
+        </div>
+        <div class="clearfix">
+         <a class="newsList-img" href="https://www.163.com/dy/article/KE5MQ4050531PW97.html">
+          <img alt="ASML亮相进博：展出两款新型光刻机！赋能“2D微" height="140" src="https://nimg.ws.126.net/?url=http%3A%2F%2Fbjnewsrec-cv.ws.126.net%2Flittle492095d8246j00t5lgvx00owd200u000fmg00u000fm.jpg&amp;thumbnail=200y140&amp;quality=100&amp;type=jpg" width="200"/>
+         </a>
+         <div class="newsDigest">
+          <p>
+          </p>
+         </div>
+        </div>
+        <div class="newsBottom clearfix">
+         <p class="shareBox">
+          <span class="sina" onclick="sharethis('sina','https://www.163.com/dy/article/KE5MQ4050531PW97.html','ASML亮相进博：展出两款新型光刻机！赋能“2D微','http://bjnewsrec-cv.ws.126.net/little492095d8246j00t5lgvx00owd200u000fmg00u000fm.jpg');">
+           sina
+          </span>
+          <span class="qqZone" onclick="sharethis('qqZone','https://www.163.com/dy/article/KE5MQ4050531PW97.html','ASML亮相进博：展出两款新型光刻机！赋能“2D微','http://bjnewsrec-cv.ws.126.net/little492095d8246j00t5lgvx00owd200u000fmg00u000fm.jpg');">
+           qqZone
+          </span>
+          <span class="renren" onclick="sharethis('rr','https://www.163.com/dy/article/KE5MQ4050531PW97.html','ASML亮相进博：展出两款新型光刻机！赋能“2D微','http://bjnewsrec-cv.ws.126.net/little492095d8246j00t5lgvx00owd200u000fmg00u000fm.jpg');">
+           renren
+          </span>
+          <span class="ydCloud" onclick="sharethis('ydCloud','https://www.163.com/dy/article/KE5MQ4050531PW97.html','ASML亮相进博：展出两款新型光刻机！赋能“2D微','http://bjnewsrec-cv.ws.126.net/little492095d8246j00t5lgvx00owd200u000fmg00u000fm.jpg');">
+           ydCloud
+          </span>
+          <a class="commentCount" data-docid="KE5MQ4050531PW97" href="https://comment.tie.163.com/KE5MQ4050531PW97.html">
+           3
+          </a>
+         </p>
+         <p class="sourceDate">
+          <span>
+           EETOP半导体社区
+          </span>
+          2025-11-12 11:41:13
+         </p>
+        </div>
+       </li>
+       <li>
+        <div class="titleBar clearfix">
+         <h3 class="bigsize">
+          <a href="https://www.163.com/dy/article/KE5MHVDT0531PW97.html">
+           【x86 嵌入式 + FPGA/SoC 专场】重磅活动开启报
+          </a>
+         </h3>
+        </div>
+        <div class="clearfix">
+         <a class="newsList-img" href="https://www.163.com/dy/article/KE5MHVDT0531PW97.html">
+          <img alt="【x86 嵌入式 + FPGA/SoC 专场】重磅活动开启报" height="140" src="https://nimg.ws.126.net/?url=http%3A%2F%2Fbjnewsrec-cv.ws.126.net%2Flittle74274342212j00t5lgoj0021d200u000u0g00u000u0.jpg&amp;thumbnail=200y140&amp;quality=100&amp;type=jpg" width="200"/>
+         </a>
+         <div class="newsDigest">
+          <p>
+          </p>
+         </div>
+        </div>
+        <div class="newsBottom clearfix">
+         <p class="shareBox">
+          <span class="sina" onclick="sharethis('sina','https://www.163.com/dy/article/KE5MHVDT0531PW97.html','【x86 嵌入式 + FPGA/SoC 专场】重磅活动开启报','http://bjnewsrec-cv.ws.126.net/little74274342212j00t5lgoj0021d200u000u0g00u000u0.jpg');">
+           sina
+          </span>
+          <span class="qqZone" onclick="sharethis('qqZone','https://www.163.com/dy/article/KE5MHVDT0531PW97.html','【x86 嵌入式 + FPGA/SoC 专场】重磅活动开启报','http://bjnewsrec-cv.ws.126.net/little74274342212j00t5lgoj0021d200u000u0g00u000u0.jpg');">
+           qqZone
+          </span>
+          <span class="renren" onclick="sharethis('rr','https://www.163.com/dy/article/KE5MHVDT0531PW97.html','【x86 嵌入式 + FPGA/SoC 专场】重磅活动开启报','http://bjnewsrec-cv.ws.126.net/little74274342212j00t5lgoj0021d200u000u0g00u000u0.jpg');">
+           renren
+          </span>
+          <span class="ydCloud" onclick="sharethis('ydCloud','https://www.163.com/dy/article/KE5MHVDT0531PW97.html','【x86 嵌入式 + FPGA/SoC 专场】重磅活动开启报','http://bjnewsrec-cv.ws.126.net/little74274342212j00t5lgoj0021d200u000u0g00u000u0.jpg');">
+           ydCloud
+          </span>
+          <a class="commentCount" data-docid="KE5MHVDT0531PW97" href="https://comment.tie.163.com/KE5MHVDT0531PW97.html">
+           0
+          </a>
+         </p>
+         <p class="sourceDate">
+          <span>
+           EETOP半导体社区
+          </span>
+          2025-11-12 11:36:36
+         </p>
+        </div>
+       </li>
+       <li>
+        <div class="titleBar clearfix">
+         <h3 class="bigsize">
+          <a href="https://www.163.com/dy/article/KE5ENQAG0511QE18.html">
+           曝射频芯片巨头启动裁员！
+          </a>
+         </h3>
+        </div>
+        <div class="clearfix">
+         <div class="newsDigest">
+          <p>
+          </p>
+         </div>
+        </div>
+        <div class="newsBottom clearfix">
+         <p class="shareBox">
+          <span class="sina" onclick="sharethis('sina','https://www.163.com/dy/article/KE5ENQAG0511QE18.html','曝射频芯片巨头启动裁员！','');">
+           sina
+          </span>
+          <span class="qqZone" onclick="sharethis('qqZone','https://www.163.com/dy/article/KE5ENQAG0511QE18.html','曝射频芯片巨头启动裁员！','');">
+           qqZone
+          </span>
+          <span class="renren" onclick="sharethis('rr','https://www.163.com/dy/article/KE5ENQAG0511QE18.html','曝射频芯片巨头启动裁员！','');">
+           renren
+          </span>
+          <span class="ydCloud" onclick="sharethis('ydCloud','https://www.163.com/dy/article/KE5ENQAG0511QE18.html','曝射频芯片巨头启动裁员！','');">
+           ydCloud
+          </span>
+          <a class="commentCount" data-docid="KE5ENQAG0511QE18" href="https://comment.tie.163.com/KE5ENQAG0511QE18.html">
+           0
+          </a>
+         </p>
+         <p class="sourceDate">
+          <span>
+           IOTE国际物联网展
+          </span>
+          2025-11-12 09:47:19
+         </p>
+        </div>
+       </li>
+       <li>
+        <div class="titleBar clearfix">
+         <h3 class="bigsize">
+          <a href="https://www.163.com/dy/article/KE5F7VEN0511838M.html">
+           自研脑机接口芯片，这家杭州企业实现高精度汉语
+          </a>
+         </h3>
+        </div>
+        <div class="clearfix">
+         <a class="newsList-img" href="https://www.163.com/dy/article/KE5F7VEN0511838M.html">
+          <img alt="自研脑机接口芯片，这家杭州企业实现高精度汉语" height="140" src="https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2025%2F1112%2F39175cf8j00t5lari00n9d000u000jrp.jpg&amp;thumbnail=200y140&amp;quality=100&amp;type=jpg" width="200"/>
+         </a>
+         <div class="newsDigest">
+          <p>
+          </p>
+         </div>
+        </div>
+        <div class="newsBottom clearfix">
+         <p class="shareBox">
+          <span class="sina" onclick="sharethis('sina','https://www.163.com/dy/article/KE5F7VEN0511838M.html','自研脑机接口芯片，这家杭州企业实现高精度汉语','http://dingyue.ws.126.net/2025/1112/39175cf8j00t5lari00n9d000u000jrp.jpg');">
+           sina
+          </span>
+          <span class="qqZone" onclick="sharethis('qqZone','https://www.163.com/dy/article/KE5F7VEN0511838M.html','自研脑机接口芯片，这家杭州企业实现高精度汉语','http://dingyue.ws.126.net/2025/1112/39175cf8j00t5lari00n9d000u000jrp.jpg');">
+           qqZone
+          </span>
+          <span class="renren" onclick="sharethis('rr','https://www.163.com/dy/article/KE5F7VEN0511838M.html','自研脑机接口芯片，这家杭州企业实现高精度汉语','http://dingyue.ws.126.net/2025/1112/39175cf8j00t5lari00n9d000u000jrp.jpg');">
+           renren
+          </span>
+          <span class="ydCloud" onclick="sharethis('ydCloud','https://www.163.com/dy/article/KE5F7VEN0511838M.html','自研脑机接口芯片，这家杭州企业实现高精度汉语','http://dingyue.ws.126.net/2025/1112/39175cf8j00t5lari00n9d000u000jrp.jpg');">
+           ydCloud
+          </span>
+          <a class="commentCount" data-docid="KE5F7VEN0511838M" href="https://comment.tie.163.com/KE5F7VEN0511838M.html">
+           0
+          </a>
+         </p>
+         <p class="sourceDate">
+          <span>
+           芯智讯
+          </span>
+          2025-11-12 09:28:55
+         </p>
+        </div>
+       </li>
+       <li>
+        <div class="titleBar clearfix">
+         <h3 class="bigsize">
+          <a href="https://www.163.com/dy/article/KE4T66LP0511BLFD.html">
+           SK海力士将DRAM与NAND整合至单一封装 实现更高
+          </a>
+         </h3>
+        </div>
+        <div class="clearfix">
+         <a class="newsList-img" href="https://www.163.com/dy/article/KE4T66LP0511BLFD.html">
+          <img alt="SK海力士将DRAM与NAND整合至单一封装 实现更高" height="140" src="https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2025%2F1112%2F0091967aj00t5kuoc0012d000hs00bwg.jpg&amp;thumbnail=200y140&amp;quality=100&amp;type=jpg" width="200"/>
+         </a>
+         <div class="newsDigest">
+          <p>
+          </p>
+         </div>
+        </div>
+        <div class="newsBottom clearfix">
+         <p class="shareBox">
+          <span class="sina" onclick="sharethis('sina','https://www.163.com/dy/article/KE4T66LP0511BLFD.html','SK海力士将DRAM与NAND整合至单一封装 实现更高','http://dingyue.ws.126.net/2025/1112/0091967aj00t5kuoc0012d000hs00bwg.jpg');">
+           sina
+          </span>
+          <span class="qqZone" onclick="sharethis('qqZone','https://www.163.com/dy/article/KE4T66LP0511BLFD.html','SK海力士将DRAM与NAND整合至单一封装 实现更高','http://dingyue.ws.126.net/2025/1112/0091967aj00t5kuoc0012d000hs00bwg.jpg');">
+           qqZone
+          </span>
+          <span class="renren" onclick="sharethis('rr','https://www.163.com/dy/article/KE4T66LP0511BLFD.html','SK海力士将DRAM与NAND整合至单一封装 实现更高','http://dingyue.ws.126.net/2025/1112/0091967aj00t5kuoc0012d000hs00bwg.jpg');">
+           renren
+          </span>
+          <span class="ydCloud" onclick="sharethis('ydCloud','https://www.163.com/dy/article/KE4T66LP0511BLFD.html','SK海力士将DRAM与NAND整合至单一封装 实现更高','http://dingyue.ws.126.net/2025/1112/0091967aj00t5kuoc0012d000hs00bwg.jpg');">
+           ydCloud
+          </span>
+          <a class="commentCount" data-docid="KE4T66LP0511BLFD" href="https://comment.tie.163.com/KE4T66LP0511BLFD.html">
+           0
+          </a>
+         </p>
+         <p class="sourceDate">
+          <span>
+           cnBeta.COM
+          </span>
+          2025-11-12 04:13:10
+         </p>
+        </div>
+       </li>
+       <li>
+        <div class="titleBar clearfix">
+         <h3 class="bigsize">
+          <a href="https://www.163.com/dy/article/KE3T7D4N05118EDB.html">
+           英特尔研究新的集成散热器安装方法：为未来更大
+          </a>
+         </h3>
+        </div>
+        <div class="clearfix">
+         <a class="newsList-img" href="https://www.163.com/dy/article/KE3T7D4N05118EDB.html">
+          <img alt="英特尔研究新的集成散热器安装方法：为未来更大" height="140" src="https://nimg.ws.126.net/?url=http%3A%2F%2Fbjnewsrec-cv.ws.126.net%2Flittle64847cf70dej00t5k40c001hd000xc00m8g.jpg&amp;thumbnail=200y140&amp;quality=100&amp;type=jpg" width="200"/>
+         </a>
+         <div class="newsDigest">
+          <p>
+          </p>
+         </div>
+        </div>
+        <div class="newsBottom clearfix">
+         <p class="shareBox">
+          <span class="sina" onclick="sharethis('sina','https://www.163.com/dy/article/KE3T7D4N05118EDB.html','英特尔研究新的集成散热器安装方法：为未来更大','http://bjnewsrec-cv.ws.126.net/little64847cf70dej00t5k40c001hd000xc00m8g.jpg');">
+           sina
+          </span>
+          <span class="qqZone" onclick="sharethis('qqZone','https://www.163.com/dy/article/KE3T7D4N05118EDB.html','英特尔研究新的集成散热器安装方法：为未来更大','http://bjnewsrec-cv.ws.126.net/little64847cf70dej00t5k40c001hd000xc00m8g.jpg');">
+           qqZone
+          </span>
+          <span class="renren" onclick="sharethis('rr','https://www.163.com/dy/article/KE3T7D4N05118EDB.html','英特尔研究新的集成散热器安装方法：为未来更大','http://bjnewsrec-cv.ws.126.net/little64847cf70dej00t5k40c001hd000xc00m8g.jpg');">
+           renren
+          </span>
+          <span class="ydCloud" onclick="sharethis('ydCloud','https://www.163.com/dy/article/KE3T7D4N05118EDB.html','英特尔研究新的集成散热器安装方法：为未来更大','http://bjnewsrec-cv.ws.126.net/little64847cf70dej00t5k40c001hd000xc00m8g.jpg');">
+           ydCloud
+          </span>
+          <a class="commentCount" data-docid="KE3T7D4N05118EDB" href="https://comment.tie.163.com/KE3T7D4N05118EDB.html">
+           4
+          </a>
+         </p>
+         <p class="sourceDate">
+          <span>
+           超能网
+          </span>
+          2025-11-11 18:54:38
+         </p>
+        </div>
+       </li>
+       <li>
+        <div class="titleBar clearfix">
+         <h3 class="bigsize">
+          <a href="https://www.163.com/dy/article/KE3KCNDH05198CJN.html">
+           国内首条12寸硅光芯片流片平台投用
+          </a>
+         </h3>
+        </div>
+        <div class="clearfix">
+         <div class="newsDigest">
+          <p>
+          </p>
+         </div>
+        </div>
+        <div class="newsBottom clearfix">
+         <p class="shareBox">
+          <span class="sina" onclick="sharethis('sina','https://www.163.com/dy/article/KE3KCNDH05198CJN.html','国内首条12寸硅光芯片流片平台投用','');">
+           sina
+          </span>
+          <span class="qqZone" onclick="sharethis('qqZone','https://www.163.com/dy/article/KE3KCNDH05198CJN.html','国内首条12寸硅光芯片流片平台投用','');">
+           qqZone
+          </span>
+          <span class="renren" onclick="sharethis('rr','https://www.163.com/dy/article/KE3KCNDH05198CJN.html','国内首条12寸硅光芯片流片平台投用','');">
+           renren
+          </span>
+          <span class="ydCloud" onclick="sharethis('ydCloud','https://www.163.com/dy/article/KE3KCNDH05198CJN.html','国内首条12寸硅光芯片流片平台投用','');">
+           ydCloud
+          </span>
+          <a class="commentCount" data-docid="KE3KCNDH05198CJN" href="https://comment.tie.163.com/KE3KCNDH05198CJN.html">
+           0
+          </a>
+         </p>
+         <p class="sourceDate">
+          <span>
+           财联社
+          </span>
+          2025-11-11 16:20:12
+         </p>
+        </div>
+       </li>
+       <li>
+        <div class="titleBar clearfix">
+         <h3 class="bigsize">
+          <a href="https://www.163.com/dy/article/KE3H7V8K05118EDB.html">
+           祥硕USB4主控芯片ASM2464PDX获雷电4认证，瞄准
+          </a>
+         </h3>
+        </div>
+        <div class="clearfix">
+         <a class="newsList-img" href="https://www.163.com/dy/article/KE3H7V8K05118EDB.html">
+          <img alt="祥硕USB4主控芯片ASM2464PDX获雷电4认证，瞄准" height="140" src="https://nimg.ws.126.net/?url=http%3A%2F%2Fbjnewsrec-cv.ws.126.net%2Flittle399d6241e6ej00t5jvho001bd000xc00irg.jpg&amp;thumbnail=200y140&amp;quality=100&amp;type=jpg" width="200"/>
+         </a>
+         <div class="newsDigest">
+          <p>
+          </p>
+         </div>
+        </div>
+        <div class="newsBottom clearfix">
+         <p class="shareBox">
+          <span class="sina" onclick="sharethis('sina','https://www.163.com/dy/article/KE3H7V8K05118EDB.html','祥硕USB4主控芯片ASM2464PDX获雷电4认证，瞄准','http://bjnewsrec-cv.ws.126.net/little399d6241e6ej00t5jvho001bd000xc00irg.jpg');">
+           sina
+          </span>
+          <span class="qqZone" onclick="sharethis('qqZone','https://www.163.com/dy/article/KE3H7V8K05118EDB.html','祥硕USB4主控芯片ASM2464PDX获雷电4认证，瞄准','http://bjnewsrec-cv.ws.126.net/little399d6241e6ej00t5jvho001bd000xc00irg.jpg');">
+           qqZone
+          </span>
+          <span class="renren" onclick="sharethis('rr','https://www.163.com/dy/article/KE3H7V8K05118EDB.html','祥硕USB4主控芯片ASM2464PDX获雷电4认证，瞄准','http://bjnewsrec-cv.ws.126.net/little399d6241e6ej00t5jvho001bd000xc00irg.jpg');">
+           renren
+          </span>
+          <span class="ydCloud" onclick="sharethis('ydCloud','https://www.163.com/dy/article/KE3H7V8K05118EDB.html','祥硕USB4主控芯片ASM2464PDX获雷电4认证，瞄准','http://bjnewsrec-cv.ws.126.net/little399d6241e6ej00t5jvho001bd000xc00irg.jpg');">
+           ydCloud
+          </span>
+          <a class="commentCount" data-docid="KE3H7V8K05118EDB" href="https://comment.tie.163.com/KE3H7V8K05118EDB.html">
+           0
+          </a>
+         </p>
+         <p class="sourceDate">
+          <span>
+           超能网
+          </span>
+          2025-11-11 15:25:13
+         </p>
+        </div>
+       </li>
+       <li>
+        <div class="titleBar clearfix">
+         <h3 class="bigsize">
+          <a href="https://www.163.com/dy/article/KE3FP3O70511CJ6T.html">
+           喜报！《智能制造》入选中国科技核心期刊
+          </a>
+         </h3>
+        </div>
+        <div class="clearfix">
+         <a class="newsList-img" href="https://www.163.com/dy/article/KE3FP3O70511CJ6T.html">
+          <img alt="喜报！《智能制造》入选中国科技核心期刊" height="140" src="https://nimg.ws.126.net/?url=http%3A%2F%2Fbjnewsrec-cv.ws.126.net%2Flittle466321afce4j00t5jvf000fjd200cy00iqg00cy00iq.jpg&amp;thumbnail=200y140&amp;quality=100&amp;type=jpg" width="200"/>
+         </a>
+         <div class="newsDigest">
+          <p>
+          </p>
+         </div>
+        </div>
+        <div class="newsBottom clearfix">
+         <p class="shareBox">
+          <span class="sina" onclick="sharethis('sina','https://www.163.com/dy/article/KE3FP3O70511CJ6T.html','喜报！《智能制造》入选中国科技核心期刊','http://bjnewsrec-cv.ws.126.net/little466321afce4j00t5jvf000fjd200cy00iqg00cy00iq.jpg');">
+           sina
+          </span>
+          <span class="qqZone" onclick="sharethis('qqZone','https://www.163.com/dy/article/KE3FP3O70511CJ6T.html','喜报！《智能制造》入选中国科技核心期刊','http://bjnewsrec-cv.ws.126.net/little466321afce4j00t5jvf000fjd200cy00iqg00cy00iq.jpg');">
+           qqZone
+          </span>
+          <span class="renren" onclick="sharethis('rr','https://www.163.com/dy/article/KE3FP3O70511CJ6T.html','喜报！《智能制造》入选中国科技核心期刊','http://bjnewsrec-cv.ws.126.net/little466321afce4j00t5jvf000fjd200cy00iqg00cy00iq.jpg');">
+           renren
+          </span>
+          <span class="ydCloud" onclick="sharethis('ydCloud','https://www.163.com/dy/article/KE3FP3O70511CJ6T.html','喜报！《智能制造》入选中国科技核心期刊','http://bjnewsrec-cv.ws.126.net/little466321afce4j00t5jvf000fjd200cy00iqg00cy00iq.jpg');">
+           ydCloud
+          </span>
+          <a class="commentCount" data-docid="KE3FP3O70511CJ6T" href="https://comment.tie.163.com/KE3FP3O70511CJ6T.html">
+           0
+          </a>
+         </p>
+         <p class="sourceDate">
+          <span>
+           机械工程学报
+          </span>
+          2025-11-11 14:59:45
+         </p>
+        </div>
+       </li>
+       <li>
+        <div class="titleBar clearfix">
+         <h3 class="bigsize">
+          <a href="https://www.163.com/dy/article/KE3E3GI20531JOTT.html">
+           中国造不出光刻机？“国家队”出手就知有没有，
+          </a>
+         </h3>
+        </div>
+        <div class="clearfix">
+         <a class="newsList-img" href="https://www.163.com/dy/article/KE3E3GI20531JOTT.html">
+          <img alt="中国造不出光刻机？“国家队”出手就知有没有，" height="140" src="https://nimg.ws.126.net/?url=http%3A%2F%2Fdingyue.ws.126.net%2F2025%2F1111%2F162f3ab8j00t5ju2e00kmd001hc00u0m.jpg&amp;thumbnail=200y140&amp;quality=100&amp;type=jpg" width="200"/>
+         </a>
+         <div class="newsDigest">
+          <p>
+          </p>
+         </div>
+        </div>
+        <div class="newsBottom clearfix">
+         <p class="shareBox">
+          <span class="sina" onclick="sharethis('sina','https://www.163.com/dy/article/KE3E3GI20531JOTT.html','中国造不出光刻机？“国家队”出手就知有没有，','http://dingyue.ws.126.net/2025/1111/162f3ab8j00t5ju2e00kmd001hc00u0m.jpg');">
+           sina
+          </span>
+          <span class="qqZone" onclick="sharethis('qqZone','https://www.163.com/dy/article/KE3E3GI20531JOTT.html','中国造不出光刻机？“国家队”出手就知有没有，','http://dingyue.ws.126.net/2025/1111/162f3ab8j00t5ju2e00kmd001hc00u0m.jpg');">
+           qqZone
+          </span>
+          <span class="renren" onclick="sharethis('rr','https://www.163.com/dy/article/KE3E3GI20531JOTT.html','中国造不出光刻机？“国家队”出手就知有没有，','http://dingyue.ws.126.net/2025/1111/162f3ab8j00t5ju2e00kmd001hc00u0m.jpg');">
+           renren
+          </span>
+          <span class="ydCloud" onclick="sharethis('ydCloud','https://www.163.com/dy/article/KE3E3GI20531JOTT.html','中国造不出光刻机？“国家队”出手就知有没有，','http://dingyue.ws.126.net/2025/1111/162f3ab8j00t5ju2e00kmd001hc00u0m.jpg');">
+           ydCloud
+          </span>
+          <a class="commentCount" data-docid="KE3E3GI20531JOTT" href="https://comment.tie.163.com/KE3E3GI20531JOTT.html">
+           4
+          </a>
+         </p>
+         <p class="sourceDate">
+          <span>
+           大卫聊科技
+          </span>
+          2025-11-11 14:49:39
+         </p>
+        </div>
+       </li>
+       <li>
+        <div class="titleBar clearfix">
+         <h3 class="bigsize">
+          <a href="https://www.163.com/dy/article/KE2UFDO605118EDB.html">
+           澜起科技发布新一代CKD芯片：可支持DDR5-9200内
+          </a>
+         </h3>
+        </div>
+        <div class="clearfix">
+         <a class="newsList-img" href="https://www.163.com/dy/article/KE2UFDO605118EDB.html">
+          <img alt="澜起科技发布新一代CKD芯片：可支持DDR5-9200内" height="140" src="https://nimg.ws.126.net/?url=http%3A%2F%2Fbjnewsrec-cv.ws.126.net%2Flittle563e293d743j00t5jgjc001hd000p000dkg.jpg&amp;thumbnail=200y140&amp;quality=100&amp;type=jpg" width="200"/>
+         </a>
+         <div class="newsDigest">
+          <p>
+          </p>
+         </div>
+        </div>
+        <div class="newsBottom clearfix">
+         <p class="shareBox">
+          <span class="sina" onclick="sharethis('sina','https://www.163.com/dy/article/KE2UFDO605118EDB.html','澜起科技发布新一代CKD芯片：可支持DDR5-9200内','http://bjnewsrec-cv.ws.126.net/little563e293d743j00t5jgjc001hd000p000dkg.jpg');">
+           sina
+          </span>
+          <span class="qqZone" onclick="sharethis('qqZone','https://www.163.com/dy/article/KE2UFDO605118EDB.html','澜起科技发布新一代CKD芯片：可支持DDR5-9200内','http://bjnewsrec-cv.ws.126.net/little563e293d743j00t5jgjc001hd000p000dkg.jpg');">
+           qqZone
+          </span>
+          <span class="renren" onclick="sharethis('rr','https://www.163.com/dy/article/KE2UFDO605118EDB.html','澜起科技发布新一代CKD芯片：可支持DDR5-9200内','http://bjnewsrec-cv.ws.126.net/little563e293d743j00t5jgjc001hd000p000dkg.jpg');">
+           renren
+          </span>
+          <span class="ydCloud" onclick="sharethis('ydCloud','https://www.163.com/dy/article/KE2UFDO605118EDB.html','澜起科技发布新一代CKD芯片：可支持DDR5-9200内','http://bjnewsrec-cv.ws.126.net/little563e293d743j00t5jgjc001hd000p000dkg.jpg');">
+           ydCloud
+          </span>
+          <a class="commentCount" data-docid="KE2UFDO605118EDB" href="https://comment.tie.163.com/KE2UFDO605118EDB.html">
+           0
+          </a>
+         </p>
+         <p class="sourceDate">
+          <span>
+           超能网
+          </span>
+          2025-11-11 09:57:14
+         </p>
+        </div>
+       </li>
+       <li>
+        <div class="titleBar clearfix">
+         <h3 class="bigsize">
+          <a href="https://www.163.com/dy/article/KE2T7CAF0511B8LM.html">
+           祥硕 USB4 设备端控制器 ASM2464PDX 正式通过英
+          </a>
+         </h3>
+        </div>
+        <div class="clearfix">
+         <a class="newsList-img" href="https://www.163.com/dy/article/KE2T7CAF0511B8LM.html">
+          <img alt="祥硕 USB4 设备端控制器 ASM2464PDX 正式通过英" height="140" src="https://nimg.ws.126.net/?url=http%3A%2F%2Fbjnewsrec-cv.ws.126.net%2Flittle4339933397fj00t5jg49001nd000mi00mig.jpg&amp;thumbnail=200y140&amp;quality=100&amp;type=jpg" width="200"/>
+         </a>
+         <div class="newsDigest">
+          <p>
+          </p>
+         </div>
+        </div>
+        <div class="newsBottom clearfix">
+         <p class="shareBox">
+          <span class="sina" onclick="sharethis('sina','https://www.163.com/dy/article/KE2T7CAF0511B8LM.html','祥硕 USB4 设备端控制器 ASM2464PDX 正式通过英','http://bjnewsrec-cv.ws.126.net/little4339933397fj00t5jg49001nd000mi00mig.jpg');">
+           sina
+          </span>
+          <span class="qqZone" onclick="sharethis('qqZone','https://www.163.com/dy/article/KE2T7CAF0511B8LM.html','祥硕 USB4 设备端控制器 ASM2464PDX 正式通过英','http://bjnewsrec-cv.ws.126.net/little4339933397fj00t5jg49001nd000mi00mig.jpg');">
+           qqZone
+          </span>
+          <span class="renren" onclick="sharethis('rr','https://www.163.com/dy/article/KE2T7CAF0511B8LM.html','祥硕 USB4 设备端控制器 ASM2464PDX 正式通过英','http://bjnewsrec-cv.ws.126.net/little4339933397fj00t5jg49001nd000mi00mig.jpg');">
+           renren
+          </span>
+          <span class="ydCloud" onclick="sharethis('ydCloud','https://www.163.com/dy/article/KE2T7CAF0511B8LM.html','祥硕 USB4 设备端控制器 ASM2464PDX 正式通过英','http://bjnewsrec-cv.ws.126.net/little4339933397fj00t5jg49001nd000mi00mig.jpg');">
+           ydCloud
+          </span>
+          <a class="commentCount" data-docid="KE2T7CAF0511B8LM" href="https://comment.tie.163.com/KE2T7CAF0511B8LM.html">
+           0
+          </a>
+         </p>
+         <p class="sourceDate">
+          <span>
+           IT之家
+          </span>
+          2025-11-11 09:35:21
+         </p>
+        </div>
+       </li>
+       <li>
+        <div class="titleBar clearfix">
+         <h3 class="bigsize">
+          <a href="https://www.163.com/dy/article/KE1R3RHB0511B8LM.html">
+           英特尔提出简化散热器组装新方法，可为高功率芯
+          </a>
+         </h3>
+        </div>
+        <div class="clearfix">
+         <a class="newsList-img" href="https://www.163.com/dy/article/KE1R3RHB0511B8LM.html">
+          <img alt="英特尔提出简化散热器组装新方法，可为高功率芯" height="140" src="https://nimg.ws.126.net/?url=http%3A%2F%2Fbjnewsrec-cv.ws.126.net%2Flittle5957caeab0ej00t5io790021d000k8007mg.jpg&amp;thumbnail=200y140&amp;quality=100&amp;type=jpg" width="200"/>
+         </a>
+         <div class="newsDigest">
+          <p>
+          </p>
+         </div>
+        </div>
+        <div class="newsBottom clearfix">
+         <p class="shareBox">
+          <span class="sina" onclick="sharethis('sina','https://www.163.com/dy/article/KE1R3RHB0511B8LM.html','英特尔提出简化散热器组装新方法，可为高功率芯','http://bjnewsrec-cv.ws.126.net/little5957caeab0ej00t5io790021d000k8007mg.jpg');">
+           sina
+          </span>
+          <span class="qqZone" onclick="sharethis('qqZone','https://www.163.com/dy/article/KE1R3RHB0511B8LM.html','英特尔提出简化散热器组装新方法，可为高功率芯','http://bjnewsrec-cv.ws.126.net/little5957caeab0ej00t5io790021d000k8007mg.jpg');">
+           qqZone
+          </span>
+          <span class="renren" onclick="sharethis('rr','https://www.163.com/dy/article/KE1R3RHB0511B8LM.html','英特尔提出简化散热器组装新方法，可为高功率芯','http://bjnewsrec-cv.ws.126.net/little5957caeab0ej00t5io790021d000k8007mg.jpg');">
+           renren
+          </span>
+          <span class="ydCloud" onclick="sharethis('ydCloud','https://www.163.com/dy/article/KE1R3RHB0511B8LM.html','英特尔提出简化散热器组装新方法，可为高功率芯','http://bjnewsrec-cv.ws.126.net/little5957caeab0ej00t5io790021d000k8007mg.jpg');">
+           ydCloud
+          </span>
+          <a class="commentCount" data-docid="KE1R3RHB0511B8LM" href="https://comment.tie.163.com/KE1R3RHB0511B8LM.html">
+           0
+          </a>
+         </p>
+         <p class="sourceDate">
+          <span>
+           IT之家
+          </span>
+          2025-11-10 23:39:14
+         </p>
+        </div>
+       </li>
+       <li>
+        <div class="titleBar clearfix">
+         <h3 class="bigsize">
+          <a href="https://www.163.com/dy/article/KE16ES4605198CJN.html">
+           影石Insta360旗下影翎全最无人机搭载地瓜机器人
+          </a>
+         </h3>
+        </div>
+        <div class="clearfix">
+         <div class="newsDigest">
+          <p>
+          </p>
+         </div>
+        </div>
+        <div class="newsBottom clearfix">
+         <p class="shareBox">
+          <span class="sina" onclick="sharethis('sina','https://www.163.com/dy/article/KE16ES4605198CJN.html','影石Insta360旗下影翎全最无人机搭载地瓜机器人','');">
+           sina
+          </span>
+          <span class="qqZone" onclick="sharethis('qqZone','https://www.163.com/dy/article/KE16ES4605198CJN.html','影石Insta360旗下影翎全最无人机搭载地瓜机器人','');">
+           qqZone
+          </span>
+          <span class="renren" onclick="sharethis('rr','https://www.163.com/dy/article/KE16ES4605198CJN.html','影石Insta360旗下影翎全最无人机搭载地瓜机器人','');">
+           renren
+          </span>
+          <span class="ydCloud" onclick="sharethis('ydCloud','https://www.163.com/dy/article/KE16ES4605198CJN.html','影石Insta360旗下影翎全最无人机搭载地瓜机器人','');">
+           ydCloud
+          </span>
+          <a class="commentCount" data-docid="KE16ES4605198CJN" href="https://comment.tie.163.com/KE16ES4605198CJN.html">
+           0
+          </a>
+         </p>
+         <p class="sourceDate">
+          <span>
+           财联社
+          </span>
+          2025-11-10 17:38:13
+         </p>
+        </div>
+       </li>
+       <li>
+        <div class="titleBar clearfix">
+         <h3 class="bigsize">
+          <a href="https://www.163.com/dy/article/KE167FA505118EDB.html">
+           台积电3nm制程节点进入“量产黄金期”，预计今
+          </a>
+         </h3>
+        </div>
+        <div class="clearfix">
+         <a class="newsList-img" href="https://www.163.com/dy/article/KE167FA505118EDB.html">
+          <img alt="台积电3nm制程节点进入“量产黄金期”，预计今" height="140" src="https://nimg.ws.126.net/?url=http%3A%2F%2Fbjnewsrec-cv.ws.126.net%2Flittle76834d0df55j00t5i5x0001od000xc00iqg.jpg&amp;thumbnail=200y140&amp;quality=100&amp;type=jpg" width="200"/>
+         </a>
+         <div class="newsDigest">
+          <p>
+          </p>
+         </div>
+        </div>
+        <div class="newsBottom clearfix">
+         <p class="shareBox">
+          <span class="sina" onclick="sharethis('sina','https://www.163.com/dy/article/KE167FA505118EDB.html','台积电3nm制程节点进入“量产黄金期”，预计今','http://bjnewsrec-cv.ws.126.net/little76834d0df55j00t5i5x0001od000xc00iqg.jpg');">
+           sina
+          </span>
+          <span class="qqZone" onclick="sharethis('qqZone','https://www.163.com/dy/article/KE167FA505118EDB.html','台积电3nm制程节点进入“量产黄金期”，预计今','http://bjnewsrec-cv.ws.126.net/little76834d0df55j00t5i5x0001od000xc00iqg.jpg');">
+           qqZone
+          </span>
+          <span class="renren" onclick="sharethis('rr','https://www.163.com/dy/article/KE167FA505118EDB.html','台积电3nm制程节点进入“量产黄金期”，预计今','http://bjnewsrec-cv.ws.126.net/little76834d0df55j00t5i5x0001od000xc00iqg.jpg');">
+           renren
+          </span>
+          <span class="ydCloud" onclick="sharethis('ydCloud','https://www.163.com/dy/article/KE167FA505118EDB.html','台积电3nm制程节点进入“量产黄金期”，预计今','http://bjnewsrec-cv.ws.126.net/little76834d0df55j00t5i5x0001od000xc00iqg.jpg');">
+           ydCloud
+          </span>
+          <a class="commentCount" data-docid="KE167FA505118EDB" href="https://comment.tie.163.com/KE167FA505118EDB.html">
+           10
+          </a>
+         </p>
+         <p class="sourceDate">
+          <span>
+           超能网
+          </span>
+          2025-11-10 17:34:14
+         </p>
+        </div>
+       </li>
+       <li>
+        <div class="titleBar clearfix">
+         <h3 class="bigsize">
+          <a href="https://www.163.com/dy/article/KE15AVUI0511JGFK.html">
+           首个开放架构单机柜级640卡超节点：“连在一起
+          </a>
+         </h3>
+        </div>
+        <div class="clearfix">
+         <a class="newsList-img" href="https://www.163.com/dy/article/KE15AVUI0511JGFK.html">
+          <img alt="首个开放架构单机柜级640卡超节点：“连在一起" height="140" src="https://nimg.ws.126.net/?url=http%3A%2F%2Fbjnewsrec-cv.ws.126.net%2Flittle5671730eb83j00t5i76r00z6d200u000ing00u000in.jpg&amp;thumbnail=200y140&amp;quality=100&amp;type=jpg" width="200"/>
+         </a>
+         <div class="newsDigest">
+          <p>
+          </p>
+         </div>
+        </div>
+        <div class="newsBottom clearfix">
+         <p class="shareBox">
+          <span class="sina" onclick="sharethis('sina','https://www.163.com/dy/article/KE15AVUI0511JGFK.html','首个开放架构单机柜级640卡超节点：“连在一起','http://bjnewsrec-cv.ws.126.net/little5671730eb83j00t5i76r00z6d200u000ing00u000in.jpg');">
+           sina
+          </span>
+          <span class="qqZone" onclick="sharethis('qqZone','https://www.163.com/dy/article/KE15AVUI0511JGFK.html','首个开放架构单机柜级640卡超节点：“连在一起','http://bjnewsrec-cv.ws.126.net/little5671730eb83j00t5i76r00z6d200u000ing00u000in.jpg');">
+           qqZone
+          </span>
+          <span class="renren" onclick="sharethis('rr','https://www.163.com/dy/article/KE15AVUI0511JGFK.html','首个开放架构单机柜级640卡超节点：“连在一起','http://bjnewsrec-cv.ws.126.net/little5671730eb83j00t5i76r00z6d200u000ing00u000in.jpg');">
+           renren
+          </span>
+          <span class="ydCloud" onclick="sharethis('ydCloud','https://www.163.com/dy/article/KE15AVUI0511JGFK.html','首个开放架构单机柜级640卡超节点：“连在一起','http://bjnewsrec-cv.ws.126.net/little5671730eb83j00t5i76r00z6d200u000ing00u000in.jpg');">
+           ydCloud
+          </span>
+          <a class="commentCount" data-docid="KE15AVUI0511JGFK" href="https://comment.tie.163.com/KE15AVUI0511JGFK.html">
+           0
+          </a>
+         </p>
+         <p class="sourceDate">
+          <span>
+           IT创事记
+          </span>
+          2025-11-10 17:18:46
+         </p>
+        </div>
+       </li>
+       <li>
+        <div class="titleBar clearfix">
+         <h3 class="bigsize">
+          <a href="https://www.163.com/dy/article/KE0PH00K0511BLFD.html">
+           后微芯片时代 晶圆级系统可能是下一个发展方向
+          </a>
+         </h3>
+        </div>
+        <div class="clearfix">
+         <a class="newsList-img" href="https://www.163.com/dy/article/KE0PH00K0511BLFD.html">
+          <img alt="后微芯片时代 晶圆级系统可能是下一个发展方向" height="140" src="https://nimg.ws.126.net/?url=http%3A%2F%2Fbjnewsrec-cv.ws.126.net%2Flittle3346d1d558aj00t5hwno000hd000hs00arg.jpg&amp;thumbnail=200y140&amp;quality=100&amp;type=jpg" width="200"/>
+         </a>
+         <div class="newsDigest">
+          <p>
+          </p>
+         </div>
+        </div>
+        <div class="newsBottom clearfix">
+         <p class="shareBox">
+          <span class="sina" onclick="sharethis('sina','https://www.163.com/dy/article/KE0PH00K0511BLFD.html','后微芯片时代 晶圆级系统可能是下一个发展方向','http://bjnewsrec-cv.ws.126.net/little3346d1d558aj00t5hwno000hd000hs00arg.jpg');">
+           sina
+          </span>
+          <span class="qqZone" onclick="sharethis('qqZone','https://www.163.com/dy/article/KE0PH00K0511BLFD.html','后微芯片时代 晶圆级系统可能是下一个发展方向','http://bjnewsrec-cv.ws.126.net/little3346d1d558aj00t5hwno000hd000hs00arg.jpg');">
+           qqZone
+          </span>
+          <span class="renren" onclick="sharethis('rr','https://www.163.com/dy/article/KE0PH00K0511BLFD.html','后微芯片时代 晶圆级系统可能是下一个发展方向','http://bjnewsrec-cv.ws.126.net/little3346d1d558aj00t5hwno000hd000hs00arg.jpg');">
+           renren
+          </span>
+          <span class="ydCloud" onclick="sharethis('ydCloud','https://www.163.com/dy/article/KE0PH00K0511BLFD.html','后微芯片时代 晶圆级系统可能是下一个发展方向','http://bjnewsrec-cv.ws.126.net/little3346d1d558aj00t5hwno000hd000hs00arg.jpg');">
+           ydCloud
+          </span>
+          <a class="commentCount" data-docid="KE0PH00K0511BLFD" href="https://comment.tie.163.com/KE0PH00K0511BLFD.html">
+           1
+          </a>
+         </p>
+         <p class="sourceDate">
+          <span>
+           cnBeta.COM
+          </span>
+          2025-11-10 13:52:13
+         </p>
+        </div>
+       </li>
+       <style>
+        .in-photoset { background:#f8f8f8; padding:0 0 17px 30px; margin:-20px 0 20px 0; position:relative; }
+.in-photoset h4 { text-align:center; color:#888; padding-top:5px; }
+.in-photoset p { margin:0; display:inline-block; *display:inline;*zoom:1;padding:10px 0 10px 18px; background:url(http://static.ws.126.net/digi/notebook2013/iconList.png) 0 -348px no-repeat; }
+.in-photoset a { color:#0f6b99; }
+.in-photoset-lst-l { float:left; padding-right:10px; }
+.in-photoset-lst-l a { display:block; }
+.in-photoset-lst-l a:hover { background:#ffa800; }
+.in-photoset-lst-l a:hover img { padding:4px 3px; width:94px; height:67px; }
+.in-photoset-lst .last { float:left; width:100px; height:75px; background:#ffa800; text-align:center; line-height:75px; }
+.in-photoset-lst .last a { color:#fff; }
+.in-photoset-lst .last strong { font-weight:normal; font-size:33px; font-family:\5B8B\4F53; }
+.in-photoset-deco { display:block; position:absolute; top:-20px; left:50%; margin-left:-5px; width: 0; height: 0; border-width: 10px 10px; border-style: solid; border-color: #fff #fff #f8f8f8 #fff; font-size: 0; line-height: 0; }
+.newsList li:hover .in-photoset-deco { border-color: #f8f8f8; }
+       </style>
+      </ul>
+      <div class="pages" id="news-flow-pagination">
+       <span class="pages_flip">
+        &lt;
+       </span>
+       <span>
+        1
+       </span>
+       <a href="//tech.163.com/special/5g_2019_02/" target="_self">
+        2
+       </a>
+       <a href="//tech.163.com/special/5g_2019_03/" target="_self">
+        3
+       </a>
+       <a href="//tech.163.com/special/5g_2019_04/" target="_self">
+        4
+       </a>
+       <a href="//tech.163.com/special/5g_2019_05/" target="_self">
+        5
+       </a>
+       <a href="//tech.163.com/special/5g_2019_06/" target="_self">
+        6
+       </a>
+       <a href="//tech.163.com/special/5g_2019_07/" target="_self">
+        7
+       </a>
+       ……
+       <a href="//tech.163.com/special/5g_2019_10/" target="_self">
+        10
+       </a>
+       <a class="pages_flip" href="//tech.163.com/special/5g_2019_02/" target="_self">
+        &gt;
+       </a>
+      </div>
+     </div>
+     <!-- tech_internet_right_col.html -->
+     <div class="right w300">
+      <span class="blank15">
+      </span>
+      <span class="blank15">
+      </span>
+      <div class="mod_cmr_list border-top-bold">
+       <h3>
+        跟贴排行
+       </h3>
+       <ul>
+        <li>
+         <span class="ranklist_hot">
+          1
+         </span>
+         <a href="https://www.163.com/tech/article/KE61PFP500097U81.html" title="AI的尽头是生物学？科学家正用“活体大脑”打造超算">
+          AI的尽头是生物学？科学家正用“活体大脑”打造超算
+         </a>
+         <em>
+          38
+         </em>
+        </li>
+        <li>
+         <span class="ranklist_hot">
+          2
+         </span>
+         <a href="https://www.163.com/tech/article/KE5K4HKD00097U7T.html" title='孙正义再清仓英伟达，高喊All In AI！网友：上次"卖飞"2000亿的教训忘了？'>
+          孙正义再清仓英伟达，高喊All In AI！网友：上次"卖飞"2000亿的教训忘了？
+         </a>
+         <em>
+          31
+         </em>
+        </li>
+        <li>
+         <span class="ranklist_hot">
+          3
+         </span>
+         <a href="https://www.163.com/tech/article/KE5CIG4G00097U7T.html" title="Meta“宫斗”大戏持续，“AI教父”杨立昆被“气”走了，网友：小扎的历史性失误">
+          Meta“宫斗”大戏持续，“AI教父”杨立昆被“气”走了，网友：小扎的历史性失误
+         </a>
+         <em>
+          24
+         </em>
+        </li>
+        <li>
+         <span class="">
+          4
+         </span>
+         <a href="https://www.163.com/tech/article/KE60RC9G00098IEO.html" title="前DeepSeek研究员罗福莉官宣加入小米MiMo团队 ">
+          前DeepSeek研究员罗福莉官宣加入小米MiMo团队
+         </a>
+         <em>
+          11
+         </em>
+        </li>
+        <li>
+         <span class="">
+          5
+         </span>
+         <a href="https://www.163.com/tech/article/KE69V7NE00098IEO.html" title="优信二手车仓储式工厂店将落户天津 ">
+          优信二手车仓储式工厂店将落户天津
+         </a>
+         <em>
+          2
+         </em>
+        </li>
+        <li>
+         <span class="">
+          6
+         </span>
+         <a href="https://www.163.com/tech/article/KE5KSDHE00098IEO.html" title="阿里云支撑双11数据：Qwen翻译模型单日调用量超14亿">
+          阿里云支撑双11数据：Qwen翻译模型单日调用量超14亿
+         </a>
+         <em>
+          1
+         </em>
+        </li>
+        <li>
+         <span class="">
+          7
+         </span>
+         <a href="https://www.163.com/tech/article/KE5QE4JC00098IEO.html" title="钉钉深度研究系统测试得分48.49分 超过OpenAI">
+          钉钉深度研究系统测试得分48.49分 超过OpenAI
+         </a>
+         <em>
+          1
+         </em>
+        </li>
+        <li>
+         <span class="">
+          8
+         </span>
+         <a href="https://www.163.com/tech/article/KE6GOO0A00098IEO.html" title="优必选全尺寸工业人形机器人Walker S2量产交付">
+          优必选全尺寸工业人形机器人Walker S2量产交付
+         </a>
+         <em>
+          0
+         </em>
+        </li>
+        <li>
+         <span class="">
+          9
+         </span>
+         <a href="https://www.163.com/tech/article/KE6KRNEI00098IEO.html" title="小米发布双11数据：全渠道累计支付金额超290亿">
+          小米发布双11数据：全渠道累计支付金额超290亿
+         </a>
+         <em>
+          0
+         </em>
+        </li>
+        <li>
+         <span class="">
+          10
+         </span>
+         <a href="https://www.163.com/tech/article/KE6KTMH200098IEO.html" title="快讯｜抖音电商商家体验分新增扣分机制">
+          快讯｜抖音电商商家体验分新增扣分机制
+         </a>
+         <em>
+          0
+         </em>
+        </li>
+       </ul>
+      </div>
+      <span class="blank15">
+      </span>
+      <span class="blank15" id="view_bt">
+      </span>
+      <div id="right_viewer">
+       <div class="mod_cmr_list border-top-bold">
+        <h3>
+         点击排行
+        </h3>
+        <ul>
+         <li>
+          <span class="ranklist_hot">
+           1
+          </span>
+          <a href="https://www.163.com/tech/article/KE307HAB00097U7T.html" title="苹果新品惨败，产线拆光、二代搁浅！消费者用行动说不：绝不为轻薄牺牲续航">
+           苹果新品惨败，产线拆光、二代搁浅！消费者用行动说
+          </a>
+          <em>
+           4518
+          </em>
+         </li>
+         <li>
+          <span class="ranklist_hot">
+           2
+          </span>
+          <a href="https://www.163.com/tech/article/KE5MDCU400098IEO.html" title="前阿里人亲述: “经济上行”时期的双十一是什么样">
+           前阿里人亲述: “经济上行”时期的双十一是什么样
+          </a>
+          <em>
+           4259
+          </em>
+         </li>
+         <li>
+          <span class="ranklist_hot">
+           3
+          </span>
+          <a href="https://www.163.com/tech/article/KE5CIG4G00097U7T.html" title="Meta“宫斗”大戏持续，“AI教父”杨立昆被“气”走了，网友：小扎的历史性失误">
+           Meta“宫斗”大戏持续，“AI教父”杨立昆被“
+          </a>
+          <em>
+           4258
+          </em>
+         </li>
+         <li>
+          <span class="">
+           4
+          </span>
+          <a href="https://www.163.com/tech/article/KE5K4HKD00097U7T.html" title='孙正义再清仓英伟达，高喊All In AI！网友：上次"卖飞"2000亿的教训忘了？'>
+           孙正义再清仓英伟达，高喊All In AI！网友
+          </a>
+          <em>
+           2946
+          </em>
+         </li>
+         <li>
+          <span class="">
+           5
+          </span>
+          <a href="https://www.163.com/tech/article/KE38BN8G00097U81.html" title="11月11日外媒科学网站摘要：告别“试药”时代！降压药效果终于能“算”出来了">
+           11月11日外媒科学网站摘要：告别“试药”时代！
+          </a>
+          <em>
+           1505
+          </em>
+         </li>
+         <li>
+          <span class="">
+           6
+          </span>
+          <a href="https://www.163.com/tech/article/KE60RC9G00098IEO.html" title="前DeepSeek研究员罗福莉官宣加入小米MiMo团队 ">
+           前DeepSeek研究员罗福莉官宣加入小米MiM
+          </a>
+          <em>
+           1206
+          </em>
+         </li>
+         <li>
+          <span class="">
+           7
+          </span>
+          <a href="https://www.163.com/tech/article/KE61PFP500097U81.html" title="AI的尽头是生物学？科学家正用“活体大脑”打造超算">
+           AI的尽头是生物学？科学家正用“活体大脑”打造超
+          </a>
+          <em>
+           587
+          </em>
+         </li>
+         <li>
+          <span class="">
+           8
+          </span>
+          <a href="https://www.163.com/tech/article/KDH3N5J200098IEO.html" title="“硅谷甄嬛传”狗血续集：奥特曼优雅挑衅 马斯克狠狠回击">
+           “硅谷甄嬛传”狗血续集：奥特曼优雅挑衅 马斯克狠
+          </a>
+          <em>
+           431
+          </em>
+         </li>
+         <li>
+          <span class="">
+           9
+          </span>
+          <a href="https://www.163.com/tech/article/KE326U8500097U7T.html" title="AI教母李飞飞万字长文引爆硅谷！大语言模型路线错了，它才是走向AGI的唯一路径 | 附原文">
+           AI教母李飞飞万字长文引爆硅谷！大语言模型路线错
+          </a>
+          <em>
+           323
+          </em>
+         </li>
+         <li>
+          <span class="">
+           10
+          </span>
+          <a href="https://www.163.com/tech/article/KE5H1D1200098IEO.html" title="华为第六届“十大发明”榜单揭晓">
+           华为第六届“十大发明”榜单揭晓
+          </a>
+          <em>
+           217
+          </em>
+         </li>
+        </ul>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+   <span id="base_bottom">
+   </span>
+   <style>
+    /* 尾部 */
+.footerbg{height:270px;border-top:1px solid #dddddd;background:none repeat-x scroll 0 0 #F8F8F8;}
+.footer{margin:0 auto;width:1000px;}
+.footer-channel{width:161px;float:left;padding:20px 0 0 0;}
+.footer-content{float:left;}
+.other-info{padding:20px 0 20px 25px;}
+.news-sub{width:200px;height:270px;float:left;border-left:1px solid #dddddd;}
+.other-channels{width:360px;height:270px;float:left;border-left:1px solid #dddddd;}
+.other-info{float:left;height:230px;width:245px;border-left:1px solid #dddddd;}
+.footer-module-content h3, .footer-module-coo h3{padding:30px 0 10px 20px;color:#808080;font-weight:bold;}
+.footer-module-content h3 a, .footer-module-content h3 a:visited{color:#808080;font-weight:bold;}
+.footer-module-content h3 a:hover{color:#ba2636;}
+.footer-module-content p a,.footer-module-content p a:visited{color:#888888;float:left;height:28px;line-height:28px;padding-left:20px;width:64px;white-space:nowrap;}
+.footer-module-coo p a,.footer-module-coo p a:visited{color:#888888;display:inline-block;*display:inline;*zoom:1;height:28px;padding:0 7px;}
+.footer-module-coo{color:#888;}
+.footer-module-content p a:hover{color:#ba2636;}
+.footer-module-coo p a:hover{color:#ba2636;}
+.footer-module-coo p{padding-left:13px;line-height:28px;}
+.hot-keys a{padding:0 10px;}
+.hot-keys span, .hot-keys a, .hot-keys a:visited{color:#333333;line-height:28px;}
+.hot-keys a:hover{color:#ba2636;}
+/* 导航 -> 搜索 */
+.top_search{display:inline;float:right;margin:21px 0 9px 0;}
+.top_search .textBox{width:256px;_width:250px;color:#888888;float:left;height:28px;line-height:28px;border:0;text-indent:3px;}
+.top_search{display: inline;float: right;margin: 21px 0 9px 0;}
+.top_search .textBox{width: 205px;background: none repeat scroll 0 0 #FFFFFF;color: #888888;float: left;height: 28px;line-height:28px;border:0;text-indent:3px;}
+.search-input-area{width:230px;height:28px;background:#fff;border-color: #e8e8e8;border-left: 1px solid #e8e8e8;border-style: solid;border-width:1px;}
+.search-logo{background: url(https://static.ws.126.net/cnews/news2012/img/icons-sprites-v3.png) no-repeat scroll -350px -70px transparent;cursor:pointer;height: 28px;width: 22px;float:left;border:0;}
+   </style>
+   <div class="footerbg">
+    <div class="footer">
+     <div class="footer-channel">
+      <a href="https://www.163.com/">
+       <img alt="网易" border="0" height="50" src="https://cms-bucket.nosdn.127.net/2018/10/10/686437bc4175415db44d1b3bcdf919b0.png" title="网易" width="119"/>
+      </a>
+     </div>
+     <div class="footer-content">
+      <div class="news-sub footer-module-content">
+       <h3>
+        科技
+       </h3>
+       <p>
+        <a href="https://tech.163.com/smart/">
+         智能
+        </a>
+        <a href="https://tech.163.com/5g/">
+         5G
+        </a>
+        <a href="https://tech.163.com/internet/">
+         互联网
+        </a>
+        <a href="https://tech.163.com/telecom/">
+         通信
+        </a>
+        <a href="https://tech.163.com/it/">
+         IT
+        </a>
+        <a href="https://tech.163.com/special/techscience/">
+         科学
+        </a>
+        <a href="https://tech.163.com/special/metaverse_2022/">
+         元宇宙
+        </a>
+        <a href="https://tech.163.com/special/S1554800475317/">
+         原创精选
+        </a>
+        <a href="https://mobile.163.com/">
+         手机
+        </a>
+        <a href="https://digi.163.com/">
+         数码
+        </a>
+        <a href="https://hea.163.com/">
+         家电
+        </a>
+       </p>
+      </div>
+      <div class="other-channels footer-module-coo">
+       <h3>
+        合作网站
+       </h3>
+       <p>
+        <a href="http://36kr.com/" rel="nofollow">
+         36氪
+        </a>
+        |
+        <a href="https://www.huxiu.com/" rel="nofollow">
+         虎嗅网
+        </a>
+        |
+        <a href="http://www.geekpark.net/" rel="nofollow">
+         极客公园
+        </a>
+        |
+        <a href="http://www.tmtpost.com/" rel="nofollow">
+         钛媒体
+        </a>
+        |
+        <a href="http://www.imeigu.com/" rel="nofollow">
+         i美股
+        </a>
+        |
+        <a href="https://cn.technode.com/" rel="nofollow">
+         动点科技
+        </a>
+        |
+        <a href="http://www.leiphone.com/">
+         雷锋网
+        </a>
+        |
+        <a href="http://www.pedaily.cn/" rel="nofollow">
+         投资界
+        </a>
+        |
+        <a href="http://tech.hexun.com/" rel="nofollow">
+         和讯科技
+        </a>
+        |
+        <a href="https://www.iyiou.com/" rel="nofollow">
+         亿欧网
+        </a>
+        |
+        <a href="http://www.qifengle.com/" rel="nofollow">
+         起风财经
+        </a>
+        |
+        <a href="https://www.tuoniaox.com/" rel="nofollow">
+         鸵鸟区块链
+        </a>
+        |
+       </p>
+       <h3>
+        联系我们
+       </h3>
+       <p>
+        主编信箱：tech2004@corp.netease.com
+       </p>
+      </div>
+      <div class="other-info">
+       <span class="blank20">
+       </span>
+       <span class="blank12">
+       </span>
+       <div class="passport-entry">
+        <div class="lofter left">
+         <a href="https://www.lofter.com/?act=qb163rk_20141031_03">
+         </a>
+        </div>
+        <div class="mail left">
+         <a href="https://email.163.com/">
+         </a>
+        </div>
+        <a class="ic_cloudapp_ft" href="https://study.163.com/?utm_source=163.com&amp;utm_medium=web_bottomlogo&amp;utm_campaign=business">
+        </a>
+        <div class="ic_newsapp_ft">
+         <a href="https://www.163.com/newsapp/#f=down">
+         </a>
+        </div>
+        <style type="text/css">
+         .passport-entry .lofter a{background-position:-110px -116px}
+.ic_newsapp_ft{float:left;_display:inline;width: 26px;height: 30px;border-left: 1px solid #cbcbcb;padding-left: 16px;margin-left: 10px;}
+.ic_newsapp_ft a{display: block;width: 26px;height: 30px;background:url(https://static.ws.126.net/f2e/news/index2015/img/newsapp.png) no-repeat;_background:url(https://static.ws.126.net/f2e/news/index2015/img/newsapp_8.png) no-repeat;background-position: 0 0;-webkit-transition:background 0.3s cubic-bezier(.17, .67, .88, 1.25);-moz-transition:background 0.3s cubic-bezier(.17, .67, .88, 1.25);-o-transition:background 0.3s cubic-bezier(.17, .67, .88, 1.25);transition:background 0.3s cubic-bezier(.17, .67, .88, 1.25);}
+.ic_newsapp_ft a:hover{background-position: 0 -31px;}
+.ic_cloudapp_ft{float:left;width: 33px;height: 33px;background:url(https://static.ws.126.net/f2e/news/res/img/cloudapp.png) no-repeat;_background:url(https://static.ws.126.net/f2e/news/res/img/cloudapp_8.png) no-repeat;background-position: 0 0;-webkit-transition:background 0.3s cubic-bezier(.17, .67, .88, 1.25);-moz-transition:background 0.3s cubic-bezier(.17, .67, .88, 1.25);-o-transition:background 0.3s cubic-bezier(.17, .67, .88, 1.25);transition:background 0.3s cubic-bezier(.17, .67, .88, 1.25);}
+.ic_cloudapp_ft:hover{background-position: 0 -34px;}
+.passport-entry .lofter a,.passport-entry .lofter a:hover{
+display: block; height: 33px; width: 33px; background-image: url(https://static.ws.126.net/f2e/travel/international_travel_mart/images/lofter_v20160217.png); background-repeat:no-repeat;  -webkit-transition: background 0.3s cubic-bezier(.17, .67, .88, 1.25), color 0.2s linear; -moz-transition: background 0.3s cubic-bezier(.17, .67, .88, 1.25), color 0.2s linear; -o-transition: background 0.3s cubic-bezier(.17, .67, .88, 1.25), color 0.2s linear; transition: background 0.3s cubic-bezier(.17, .67, .88, 1.25), color 0.2s linear;
+}
+.passport-entry .lofter a{ background-position:0 0; }
+.passport-entry .lofter a:hover{ background-position:0px -35px; }
+/*底部微博分享*/
+.passport-entry { float:left; padding:2px 0 0 0; }
+.passport-entry a { padding: 0 3px;}
+.passport-entry .weibo a, .passport-entry .mail a,.passport-entry .rss a,.passport-entry .weibo a:hover,.passport-entry .mail a:hover,.passport-entry .rss a:hover{  display: block; height: 33px; width: 33px;  background-image:url(https://static.ws.126.net/tech/2016/3/2/2016030216233724735.png); background-repeat:no-repeat;  -webkit-transition: background 0.3s cubic-bezier(.17, .67, .88, 1.25), color 0.2s linear; -moz-transition: background 0.3s cubic-bezier(.17, .67, .88, 1.25), color 0.2s linear; -o-transition: background 0.3s cubic-bezier(.17, .67, .88, 1.25), color 0.2s linear; transition: background 0.3s cubic-bezier(.17, .67, .88, 1.25), color 0.2s linear;}
+.passport-entry .weibo a{background-position:0 0;}
+.passport-entry .mail a{ background-position:-40px 0; }
+.passport-entry .rss a{ background-position:-80px 0; }
+.passport-entry .weibo a:hover{ background-position:0 -35px; }
+.passport-entry .mail a:hover{ background-position:-40px -35px; }
+.passport-entry .rss a:hover{ background-position:-80px -35px; }
+        </style>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+   <!-- 底部导航条 -->
+   <div class="N-nav-bottom">
+    <div class="N-nav-bottom-main" style="min-width: 1024px;">
+     <div class="ntes_foot_link" style="min-width: 1024px;">
+      <span class="N-nav-bottom-copyright">
+       <span class="N-nav-bottom-copyright-icon">
+        ©
+       </span>
+       1997-2025 网易公司版权所有
+      </span>
+      <a href="https://corp.163.com/">
+       About NetEase
+      </a>
+      |
+      <a href="https://corp.163.com/gb/about/overview.html">
+       公司简介
+      </a>
+      |
+      <a href="https://corp.163.com/gb/contactus.html">
+       联系方法
+      </a>
+      |
+      <a href="https://corp.163.com/gb/job/job.html">
+       招聘信息
+      </a>
+      |
+      <a href="https://help.163.com/">
+       客户服务
+      </a>
+      |
+      <a href="https://corp.163.com/gb/legal.html">
+       隐私政策
+      </a>
+      |
+      <!--  <a ne-role="feedBackLink" ne-click="handleFeedBackLinkClick()" href="http://www.163.com/special/0077450P/feedback_window.html" class="ne_foot_feedback_link">意见反馈</a> | -->
+      <a href="https://www.163.com/special/0077jt/tipoff.html">
+       不良信息举报 Complaint Center
+      </a>
+      |
+      <a href="https://jubao.163.com/">
+       廉正举报
+      </a>
+      |
+      <a href="https://corp.163.com/special/008397U0/reporting_infringements.html">
+       侵权投诉
+      </a>
+     </div>
+    </div>
+   </div>
+   <script>
+    if (/closetie/.test(window.location.search)) {
+  function addNewStyle(newStyle) {
+    var styleElement = document.getElementById('styles_js');
+    if (!styleElement) {
+      styleElement = document.createElement('style');
+      styleElement.type = 'text/css';
+      styleElement.id = 'styles_js';
+      document.getElementsByTagName('head')[0].appendChild(styleElement);
+    }
+    styleElement.appendChild(document.createTextNode(newStyle));
+  }
+  addNewStyle('.tie-area, .comment-wrap, .ep-tie-top {display: none !important;} .post_comment {opacity: 0;padding: 0;margin: 0;min-height: 0px !important;} .post_tie_top {opacity: 0;} .js-tielink {display: none;}');
+}
+   </script>
+  </div>
+  <script src="//img1.cache.netease.com/f2e/ent/article_list/ntes_ui_mouseMoveScrollImageBox.605778.min.js">
+  </script>
+  <script>
+   var sharethis=function(e,o,n,t){switch(e){case"163":o="http://t.163.com/article/user/checkLogin.do?link=http://digi.163.com/&source="+encodeURIComponent("\u7f51\u6613\u6570\u7801")+"&info="+encodeURIComponent(n+" "+o)+"&images="+t+"&togImg=true";break;case"sina":o="http://service.weibo.com/share/share.php?title="+encodeURIComponent(n+" "+o)+"&pic="+t;break;case"rr":o="http://widget.renren.com/dialog/share?resourceUrl="+encodeURIComponent(o+"#sns_renren")+"&title="+n+"&images="+t;break;case"ydCloud":o="http://note.youdao.com/memory/?url="+o+"&title="+encodeURIComponent(n+"&summary=&product=\u7f51\u6613163\u95e8\u6237");break;case"qqZone":o="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url="+encodeURIComponent(o+"#sns_qqZone&title="+n);break;default:break}window.open(o)};
+  </script>
+  <script src="//static.ws.126.net/f2e/tech/article_list/article_list.1251422.min.js">
+  </script>
+  <script>
+   (function(){main()})();
+  </script>
+  <style>
+   body{overflow: initial;}
+  </style>
+  <!--无障碍功能-->
+  <style type="text/css">
+   .ntes-nav-wza,.ntes-nav-wzapage,.ntes-nav-wza-show{float: left;padding-left: 3px;margin-left: 2px;margin-right:10px;position: relative;}
+.ntes-nav-wza,.ntes-nav-wzapage{display: none;}
+.ntes-nav-wza-show{display: block;}
+/*.ntes-nav-wza:before{background: url(https://static.ws.126.net/163/f2e/www/index20170701/images/shilaohua_v2.png) -1px 0px;width: 14px;height: 12px;content: "";position: absolute;left: 2px;top: 16px;}*/
+  </style>
+  <a class="ntes-nav-wza" href="javascript:void(0)" id="cniil_wza" target="_self">
+   无障碍浏览
+  </a>
+  <a class="ntes-nav-wzapage" href="javascript:void(0)" id="js_gowza" target="_self">
+   进入关怀版
+  </a>
+  <script type="text/javascript">
+   (function(){
+        function wzaInit(){
+            var wza_link = document.getElementById("cniil_wza");
+            var gowza_link = document.getElementById("js_gowza");
+            var nav_left = document.getElementById("js_N_nav_left");
+            var ua = navigator.userAgent.toLowerCase();
+            var wzaUrl = document.getElementsByTagName("body")[0].getAttribute("aria-url");
+            if(!/ipad/i.test(ua) && wza_link && nav_left){
+                nav_left.appendChild(wza_link);
+                wza_link.className = "ntes-nav-wza-show";
+            }
+            if(!/ipad/i.test(ua) && gowza_link && nav_left && wzaUrl){
+                nav_left.appendChild(gowza_link);	
+                gowza_link.setAttribute("href",wzaUrl);
+                gowza_link.className = "ntes-nav-wza-show";
+            }
+            wza_link.onclick = function () {
+                if(!window.ntm || !window.ntm.projectId)return;
+                var param = {
+                    "val_act": "wzanavclick",
+                    "projectid": window.ntm.projectId
+                }
+                window.NTESAntAnalysis.sendData(param);  
+            }
+            gowza_link.onclick = function () {
+                if(!window.ntm || !window.ntm.projectId)return;
+                var param = {
+                    "val_act": "wzapageclick",
+                    "projectid": window.ntm.projectId
+                }
+                window.NTESAntAnalysis.sendData(param);  
+            }
+            if ( window.addEventListener ) {
+                window.addEventListener("load", function(){wzaReport();}, false);
+            } else if ( window.attachEvent ) {
+                window.attachEvent("onload", function(){wzaReport();});
+            }
+        }
+        
+        function wzaReport(){
+            setTimeout(function(){
+                if(!window.ntm || !window.ntm.projectId || document.getElementsByTagName('body')[0].className.indexOf("ariabodytopfiexed") < 0)return;
+                var param = {
+                    "val_act": "wza-default-open",
+                    "projectid": window.ntm.projectId
+                }
+                window.NTESAntAnalysis.sendData(param); 
+            },3000);
+        }
+        wzaInit();
+    })();
+  </script>
+  <script charset="utf-8" src="https://static.ws.126.net/163/f2e/common/wza230620/aria.js?appid=a6655141bab6921b58446b4b806b9fbf" type="text/javascript">
+  </script>
+  <!-- 易信x -->
+  <style>
+   .ne-shares-pop6x1 li:first-child{display: none}
+.ne-shares-pop6x1 li {padding: 5px 0}
+  </style>
+  <script>
+   !function(i){function t(){}function e(){var i=Math.round((+new Date-w)/1e3);return 0>i?0:i}function n(i){var t=i.className,e=u(i),n={script:1,style:1,link:1,img:1,hr:1,br:1},a=!0;return n[e]?a=!1:/blank\d/.test(t)&&(a=!1),a}function a(t){_||(l&&window._ntes_sendInfo?(i.each(B,function(i,t){f(t)}),_=!0):B.push(t)),_&&f(t)}function r(i){return 10>i?i.toString():i>=62?"z":String.fromCharCode(i+(36>i?55:61))}function o(i,t){if(!t)return i;var e=i.length-1,n=i.charCodeAt(e);return 58>n?n-=48:91>n?n-=55:123>n&&(n-=61),i.substr(0,e)+r(n+t)}function c(i,t,e){t&&t.setAttribute((e?"_":"")+"jcid",i)}function s(i){if(i){var t=this.getAttribute("href")||"";p++;var n="/ntes_p?"+b+"&_nct="+e()+"&_nah="+escape(t)+"&_nat={id}_"+i;a(n)}}function f(i){_ntes_sendInfo("jc",_ntes_src_addr+i.replace("{id}",l))}function h(i,t,e){for(var n=0,a={a:1,area:1};!a[u(i)]&&!(e=i.getAttribute("_jcid"));)if(i=i.parentNode,!i.tagName||n++>5)return;var r=i;if(!e)for(;i&&i!=t&&!(e=i.getAttribute("jcid"));)i=i.parentNode;r&&e&&s.call(r,e)}function u(i){return i.tagName.toLowerCase()}function d(t,e,n){if("iframe"!=u(t))e(t,n);else{var a,r=v(t),o=function(){if("function"==typeof a&&a.call(this),r=v(t)){var o=r.body;i(o).addEvent("click",function(i){var t=i.target;h(t,o)}),e(o,n)}};r&&/^http/.test(r.location.href)?o():t.attachEvent?t.attachEvent("onload",o):(a=t.onload,t.onload=o)}}function v(i){var t;try{t=i.contentDocument}catch(e){}if(!t&&i.contentWindow){try{var n=i.contentWindow.document;"object"==typeof n&&(t=n)}catch(e){}if(!t)return null}var a=1;try{t.location&&(a=0)}catch(e){}return a?null:t}var l,g,b="_nacc=siteclick&_npurl="+escape(document.URL),p=0,_=!1,B=[],m=document.body,x=i(window),z=window.performance,w=z&&z.timing?z.timing.connectStart:+new Date,A=[function(i,t,e){c(i+r(e.start||1),t,e.all)},function(t,e,n){var a=n.start||1;i("a",e).each(function(i,e){c(t+r(a++),e)})},function(t,e,a){for(var o=1,s=a.level||1,f=[e],h=0;s>h;h++){var d=[];i.each(f,function(t,e){var a=0;"a"==u(e)||/ntes-nav-select/.test(e.className)||i.each(e.children,function(i,t){n(t)&&(d.push(t),a++)}),a||d.push(e)}),f=d}i.each(f,function(i,e){c(t+r(o++),e)})},function(t,e){var n=i(">form",e);n[0]&&n.addEvent("submit",function(){s.call(this,t+"1")})},function(t,e,n){var a=i(n.h,e),o=i(n.b,e);if(a&&o){var s=n.step||10,f=2;c(t+"1",e),a.each(function(i,e){c(t+r(f+i*s),e)}),o.each(function(i,e){c(t+r(f+i*s+1),e)})}},function(t,e,a){var o=a.union||"",s={};if(/^[\s\d,]+$/.test(o)){var f=0;i.each(o.split(/\s*,\s*/),function(i,t){if(t=parseInt(t))for(var e=0;t>e;e++)s[f++]=i})}var h=2;c(t+"1",e);var u=parseInt(a.step)||10,d=i(a.h,e);if(d&&v){i.each(d,function(i,e){c(t+r(i*u+h),e)});var v=i(a.b,e);i.each(v,function(e,a){var o=e*u+h+1,f=a.children;if(0==f.length)f=[a];else for(;1==f.length;)f=f[0].children;var d=0;i.each(f,function(i,e){n(e)&&("undefined"!=typeof s[i]&&(d=s[i]),c(t+r(o+d),e),d++)})})}}];t.prototype={init:function(t,n){t&&5==t.length&&(l=t),g||(g=Math.random()<(n||.1),g&&(i("body").addEvent("click",function(i){h(i.target,m)}),i.ready(function(){function i(){t&&(a("/ntes_u?"+t+"&_nct="+e()+"&_mcn="+p+n),t=0)}var t=b+"&_nch={id}",n="",r="&_msl="+e();x.addEvent("load",function(){n="&_msl="+e()}),a("/ntes_u?"+t+r),x.addEvent("beforeunload",i);var o=navigator.userAgent.toLowerCase();!/compatible/.test(o)&&/firefox/.test(o)&&x.addEvent("unload",i)}),this.retain&&this.area(m,this.retain)))},area:function(t,e){var n=this,a=function(i,t){n.area(i,t)};for(var r in e){var o=e[r],c=0;/(.*?)\*$/.test(r)&&(r=RegExp.$1,c=1);var s=r?/^#/.test(r)?i(r):i(r,t):[t];i.util.isArray(s)||(s=[s]);for(var f=0;f<s.length;f++){var h=c?o[0]:o[f];if(h&&s[f])if(h.i)for(var u=h.s||1,v=0;u>v;v++)h.j=v,this.zone(s[f+v],h);else d(s[f],a,h)}}},zone:function(t,e){var n=o(e.i,e.j),a=A[e.f||0],r=e.p||{};if(t&&a)if(r.dyn){var c,s;i(t).addEvent("mouseover",function(){for(var i,e=t.children[0];e&&(i=e.children[0]);)e=i;var o=t.innerHTML.replace(/<.*?>/g,"").length;!e||e==c&&o==s||(a(n,t,r),c=e,s=o)})}else d(t,function(i){a(n,i,r)})},batch:function(i){g?this.area(m,i):this.retain=i}},window._aCM=new t}(NTES),function(){_aCM.init("$cmonid"),setTimeout(function(){_aCM.batch({"#js_N_nav":[{"":[{"":[{i:"111",f:1}]}]}],".N-nav-channel":[{"":[{"":[{i:"211",f:1}]}]}],".channel>div":[{">h1":[{"":[{i:"311"}]}],">.bread-pieces":[{"":[{i:"321",f:1}]}],">.top_search":[{"":[{i:"331",f:3}]}]}],".nav":[{">.nav-green":[{"":[{i:"411",f:1}]}]}],"#news-flow-content":[{">li":[{".bigsize":[{i:"511"}],">div":[0,{i:"512"}],".shareBox":[{i:"513"}]},{".bigsize":[{i:"521"}],">div":[0,{i:"522"}],".shareBox":[{i:"523"}]},{".bigsize":[{i:"531"}],">div":[0,{i:"532"}],".shareBox":[{i:"533"}]},{".bigsize":[{i:"541"}],">div":[0,{i:"542"}],".shareBox":[{i:"543"}]},{".bigsize":[{i:"551"}],">div":[0,{i:"552"}],".shareBox":[{i:"553"}]},{".bigsize":[{i:"561"}],">div":[0,{i:"562"}],".shareBox":[{i:"563"}]},{".bigsize":[{i:"571"}],">div":[0,{i:"572"}],".shareBox":[{i:"573"}]},{".bigsize":[{i:"581"}],">div":[0,{i:"582"}],".shareBox":[{i:"583"}]},{".bigsize":[{i:"591"}],">div":[0,{i:"592"}],".shareBox":[{i:"593"}]},{".bigsize":[{i:"5A1"}],">div":[0,{i:"5A2"}],".shareBox":[{i:"5A3"}]},{".bigsize":[{i:"5B1"}],">div":[0,{i:"5B2"}],".shareBox":[{i:"5B3"}]},{".bigsize":[{i:"5C1"}],">div":[0,{i:"5C2"}],".shareBox":[{i:"5C3"}]},{".bigsize":[{i:"5D1"}],">div":[0,{i:"5D2"}],".shareBox":[{i:"5D3"}]},{".bigsize":[{i:"5E1"}],">div":[0,{i:"5E2"}],".shareBox":[{i:"5E3"}]},{".bigsize":[{i:"5F1"}],">div":[0,{i:"5F2"}],".shareBox":[{i:"5F3"}]},{".bigsize":[{i:"5G1"}],">div":[0,{i:"5G2"}],".shareBox":[{i:"5G3"}]},{".bigsize":[{i:"5H1"}],">div":[0,{i:"5H2"}],".shareBox":[{i:"5H3"}]},{".bigsize":[{i:"5I1"}],">div":[0,{i:"5I2"}],".shareBox":[{i:"5I3"}]},{".bigsize":[{i:"5J1"}],">div":[0,{i:"5J2"}],".shareBox":[{i:"5J3"}]},{".bigsize":[{i:"5K1"}],">div":[0,{i:"5K2"}],".shareBox":[{i:"5K3"}]}]}],"#news-flow-pagination":[{"":[{"":[{i:"611",f:2}]}]}],".border-top-bold":[{">.top_search":[{"":[{i:"711",f:3}]}],">.hot-tags":[{"":[{i:"721"}]}]}],".col-special":[{".plrb10":[{"":[{i:"811"}]},{"":[{i:"831"}]},{"":[{i:"851"}]},{"":[{i:"871"}]}],".pic-text-title":[{"":[{i:"821",f:2}]},{"":[{i:"841",f:2}]},{"":[{i:"861",f:2}]},{"":[{i:"881",f:2}]}],">.col-special-per":[{"":[{i:"891"}]}]},{".plrb10":[{"":[{i:"911"}]},{"":[{i:"931"}]},{"":[{i:"951"}]}],".pic-text-title":[{"":[{i:"921",f:2}]},{"":[{i:"941",f:2}]},{"":[{i:"961",f:2}]}],">.contribute":[{"":[{i:"971"}]}]}],"*#guess":[{li:[{"":[{i:"A11"}]},{"":[{i:"A21"}]},{"":[{i:"A31"}]},{"":[{i:"A41"}]},{"":[{i:"A51"}]},{"":[{i:"A61"}]},{"":[{i:"A71"}]}]},{li:[{"":[{i:"B11"}]},{"":[{i:"B21"}]},{"":[{i:"B31"}]},{"":[{i:"B41"}]},{"":[{i:"B51"}]},{"":[{i:"B61"}]},{"":[{i:"B71"}]}]}],".cool-pro":[{li:[{"":[{i:"C11",f:1}]},{"":[{i:"C21",f:1}]},{"":[{i:"C31",f:1}]},{"":[{i:"C41",f:1}]}],".slide-right-ctrl":[{"":[{i:"C51"}]}]}],".footer-channel":[{"":[{"":[{i:"D11"}]}]}],".news-sub":[{"":[{"":[{i:"E11",f:1}]}]}],".other-channels":[{">p":[{"":[{i:"F11",f:1}]},{"":[{i:"F21"}]}]}],".other-info":[{".weibo":[{"":[{i:"G11"}]}],".mail":[{"":[{i:"G21"}]}],".rss":[{"":[{i:"G31"}]}],">.top_search":[{"":[{i:"G41",f:3}]}],">.hot-keys":[{"":[{i:"G51",f:1}]}]}],".ntes_foot_link":[{"":[{"":[{i:"H11",f:1}]}]}],"#js_passportUserNameList":[{"":[{"":[{i:"I11"}]}]}]})},50)}();
+  </script>
+  <!-- STAT WRating v1.0 -->
+  <!-- STAT NetEase Devilfish 2006 -->
+  <script type="text/javascript">
+   function neteaseTracker(){ }
+  </script>
+  <!-- big data statistics -->
+  <!-- big data analysis 0628 -->
+  <script src="https://static.ws.126.net/f2e/products/analysis/js/analysis0628.350ctAoOoFtN.1.js">
+  </script>
+  <!-- 蚂蚁统计-->
+  <script src="//static.ws.126.net/163/frontend/libs/antanalysis.min.js">
+  </script>
+  <script src="//static.ws.126.net/163/frontend/antnest/NTM-KFGT6I8U-47.js">
+  </script>
+ </body>
+</html>
